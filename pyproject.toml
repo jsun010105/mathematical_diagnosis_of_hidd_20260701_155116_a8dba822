@@ -1,0 +1,9 @@
+[project]
+name = "research-workspace"
+version = "0.1.0"
+description = "Mathematics research workspace"
+requires-python = ">=3.10"
+dependencies = ["pypdf", "requests", "arxiv"]
+
+[tool.uv]
+package = false

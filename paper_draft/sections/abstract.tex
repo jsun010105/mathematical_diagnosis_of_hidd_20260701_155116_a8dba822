@@ -1,0 +1,20 @@
+When fine-tuning fails to change a model's behavior, is the model genuinely robust or
+was the training signal ineffective? We formalize this question through the geometry of a
+weighted \emph{contradictory objective} $L=\sum_i w_i L_i$ trained by gradient descent with
+step $\eta$, model a ``null result'' as a critical point $\theta^*$ with $\nabla L(\theta^*)=0$,
+and prove a single computable criterion that separates the two cases. Our main theorem states
+that the null is genuinely robust if and only if the spectrum of the combined Hessian
+$H=\nabla^2 L(\theta^*)$ lies strictly inside the open interval $(0,2/\eta)$; every artifact
+null is caused by an eigenvalue leaving this window, and the offending eigenvalue names the
+failure mode (a negative eigenvalue is a saddle, a zero eigenvalue is a degenerate flat
+direction, and an eigenvalue at least $2/\eta$ is edge-of-stability oscillation). Three
+results of independent interest follow. First, gradient anti-parallelism ($\cos\varphi=-1$) is
+necessary but \emph{not} sufficient for an artifact, correcting a common reading of the
+gradient-conflict literature: a genuine minimum and an unstable saddle both exhibit it, and
+only the definiteness of $H$ discriminates. Second, for the canonical pair
+$L=w_a L_a-w_b L_b$ the null is robust exactly when the contradiction ratio $r=w_b/w_a$ is
+below the smallest generalized eigenvalue of the pencil $(H_a,H_b)$, a closed-form threshold.
+Third, the artifact's behavioral escape grows as $e^{|\lambda_{\min}|t}$, and a Beta--Binomial
+Bayes factor recovers the robust/artifact label consistently. The proofs use second-order Taylor
+reduction, generalized Rayleigh quotients, and linearized dynamics. Every analytic claim is
+cross-checked numerically to machine precision.

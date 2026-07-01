@@ -1,0 +1,115 @@
+\section{Preliminaries}
+\label{sec:prelim}
+
+\subsection{Notation and conventions}
+Parameters are $\theta\in\mathbb{R}^d$. Each objective $L_i\colon\mathbb{R}^d\to\mathbb{R}$ is
+$C^2$, with weights $w_i>0$. The \emph{combined loss} is $L=\sum_i w_i L_i$, with combined
+gradient $g=\nabla L=\sum_i w_i g_i$ (writing $g_i=\nabla L_i$) and \emph{combined Hessian}
+$H=\nabla^2 L=\sum_i w_i H_i$ (writing $H_i=\nabla^2 L_i$). We denote the eigenvalues of a
+symmetric matrix $M$ by $\lambda_{\min}(M)\le\cdots\le\lambda_{\max}(M)$ and its spectrum by
+$\spec(M)$; $M\succ0$ ($M\succeq0$) means positive (semi)definite. The \emph{sharpness} of $L$
+at $\theta$ is $S(\theta)=\lambda_{\max}(H)$.
+
+Gradient descent with step $\eta>0$ is the map $\theta_{t+1}=\theta_t-\eta\,g(\theta_t)$; its
+continuous-time counterpart is the gradient flow $\dot\theta=-g(\theta)$.
+
+\begin{definition}[Contradictory pair and contradiction ratio]
+\label{def:contra}
+A \emph{contradictory pair} is a combined loss of the form $L=w_aL_a-w_bL_b$ with $w_a,w_b>0$,
+modelling ``maximize versus minimize'' the same behavioral tendency. Its combined Hessian is
+$H=w_aH_a-w_bH_b$, and we call $r\coloneqq w_b/w_a$ the \emph{contradiction ratio}. Note that
+$H$ can be indefinite even when $H_a,H_b\succ0$.
+\end{definition}
+
+\begin{definition}[Null and stall]
+\label{def:null}
+A \emph{null} is a critical point $\theta^*$ of $L$: $\nabla L(\theta^*)=0$. A null is a
+\emph{stall} if some individual gradient is nonzero, $g_i(\theta^*)\neq0$ for some $i$ (the
+objectives cancel rather than jointly vanishing).
+\end{definition}
+
+\begin{definition}[Diagnostics]
+\label{def:diag}
+For objectives with gradients $g_i,g_j$ we write the \emph{gradient conflict}
+$\cos\varphi_{ij}=\langle g_i,g_j\rangle/(\|g_i\|\,\|g_j\|)$. The \emph{Pareto / min-norm
+measure} is $\rho^*(\theta)=\min_{\alpha\in\Delta}\|\sum_i\alpha_i g_i\|$, where $\Delta$ is the
+probability simplex; $\theta$ is \emph{Pareto-stationary} iff $\rho^*(\theta)=0$. The GD
+\emph{stability threshold} is $2/\eta$.
+\end{definition}
+
+\begin{definition}[Generalized eigenvalues of a pencil]
+\label{def:pencil}
+For symmetric $H_a,H_b$ with $H_b\succ0$, the \emph{generalized eigenvalues}
+$\mu_1\le\cdots\le\mu_d$ of the pencil $(H_a,H_b)$ are the roots of $\det(H_a-\mu H_b)=0$;
+equivalently they are the eigenvalues of $H_b^{-1/2}H_aH_b^{-1/2}$. If $H_a\succ0$ then all
+$\mu_k>0$. We write $\mu_{\min}=\mu_1$.
+\end{definition}
+
+\subsection{Prerequisite results}
+We use the following standard facts without reproof.
+
+\begin{proposition}[Generalized Rayleigh quotient]
+\label{prop:rayleigh}
+For symmetric $H_a$ and $H_b\succ0$,
+\[
+   \min_{x\neq0}\frac{x^\top H_a x}{x^\top H_b x}=\lambda_{\min}\bigl(H_b^{-1/2}H_aH_b^{-1/2}\bigr)=\mu_{\min},
+\]
+with the minimum attained at $x=H_b^{-1/2}v$, where $v$ is a bottom eigenvector of
+$H_b^{-1/2}H_aH_b^{-1/2}$.
+\end{proposition}
+
+\begin{proposition}[Weyl's inequality]
+\label{prop:weyl}
+For symmetric matrices $A,B$, $\lambda_{\min}(A+B)\ge\lambda_{\min}(A)+\lambda_{\min}(B)$ and,
+consequently, $\lambda_{\min}(A-B)\ge\lambda_{\min}(A)-\lambda_{\max}(B)$.
+\end{proposition}
+
+\begin{proposition}[Descent / stability threshold~\cite{damian2022self}]
+\label{prop:descent}
+If the sharpness satisfies $S(\theta)\le\ell$, a GD step obeys
+$L(\theta^+)\le L(\theta)-\tfrac12\eta(2-\eta\ell)\|\nabla L(\theta)\|^2$, so the loss decreases
+whenever $\eta<2/\ell$. Read spectrally at a quadratic, GD with step $\eta$ is locally
+contractive along an eigendirection with eigenvalue $\lambda$ iff $0<\lambda<2/\eta$.
+\end{proposition}
+
+\begin{proposition}[Pareto-stationarity dichotomy~\cite{sener2018multi}]
+\label{prop:pareto}
+At any $\theta$, either the min-norm convex combination of the gradients is zero (so $\theta$ is
+Pareto-stationary, $\rho^*(\theta)=0$) or it is a common descent direction improving all
+objectives simultaneously.
+\end{proposition}
+
+We also invoke the Hartman--Grobman theorem for the qualitative equivalence of a flow and its
+linearization at a hyperbolic fixed point (i.e.\ where $H$ has no zero eigenvalue); for the
+linear GD recursion the analysis below is exact.
+
+\subsection{Local reduction to the quadratic model}
+\label{sub:local}
+The following observation makes the quadratic model general and is used throughout
+Section~\ref{sec:main}.
+
+\begin{proposition}[Local quadratic reduction]
+\label{prop:local}
+Let $\theta^*$ be a null of $L\in C^2$ and $H=\nabla^2 L(\theta^*)$. Then
+\[
+  L(\theta)=L(\theta^*)+\tfrac12(\theta-\theta^*)^\top H(\theta-\theta^*)+o(\|\theta-\theta^*\|^2),
+\qquad
+  \theta_{t+1}-\theta^*=(I-\eta H)(\theta_t-\theta^*)+o(\|\theta_t-\theta^*\|).
+\]
+Every diagnostic of Definition~\ref{def:diag} and every dynamical quantity below depends on
+$\theta^*$ only through $H$. Consequently a statement proved for the exact quadratic
+$L(\theta)=\tfrac12(\theta-\theta^*)^\top H(\theta-\theta^*)$ holds to second order at a general
+smooth null and controls the local dynamics (exactly for the linear GD recursion; up to
+topological conjugacy for the flow away from zero-eigenvalue modes).
+\end{proposition}
+
+\begin{proof}
+Taylor's theorem at $\theta^*$ with $\nabla L(\theta^*)=0$ gives the loss expansion. Substituting
+it into $\theta_{t+1}=\theta_t-\eta\nabla L(\theta_t)$ and using
+$\nabla L(\theta)=H(\theta-\theta^*)+o(\|\theta-\theta^*\|)$ yields the linearized recursion. The
+final claim is the content of Proposition~\ref{prop:descent} together with Hartman--Grobman.
+\end{proof}
+
+Throughout Section~\ref{sec:main} we take the per-objective Hessians $H_i\succ0$ unless stated
+otherwise; the contradictory structure enters only through the relative sign in
+$L=w_aL_a-w_bL_b$.

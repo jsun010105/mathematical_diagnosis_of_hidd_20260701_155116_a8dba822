@@ -1,0 +1,91 @@
+\section{Introduction}
+\label{sec:intro}
+
+A recurring difficulty in the empirical study of machine-learning models is the interpretation
+of a \emph{null result}. Suppose one fine-tunes a model with an intervention designed to change
+its behavior, and observes no change. Two very different explanations are consistent with this
+observation: the model may be \emph{genuinely robust}, sitting in a stable basin that the
+intervention cannot escape; or the training signal may have been \emph{ineffective}---mutually
+cancelling, off-distribution, or dynamically unstable---so that the absence of an observed
+effect is a \emph{methodological artifact} masking a latent vulnerability. Treating an artifact
+null as evidence of robustness is dangerous: a model can look perfectly aligned under one
+evaluation yet flip under a small distribution shift, as documented by backdoor constructions in
+which misaligned behavior is below $0.1\%$ without a trigger and near $50\%$ with
+it~\cite{betley2025emergent}. The two explanations are behaviorally indistinguishable at the
+null itself, so a purely behavioral evaluation cannot separate them.
+
+This paper gives a computable mathematical criterion that does separate them. The key move is to
+model a null as a critical point of a training objective and to read its status off the
+\emph{local geometry} of the loss, rather than off behavior alone. Concretely, we study a
+weighted objective $L=\sum_i w_i L_i$ trained by gradient descent (GD) with step size $\eta$,
+and we call a parameter $\theta^*$ with $\nabla L(\theta^*)=0$ a \emph{null}. Because
+$\nabla L(\theta^*)=0$, the second-order Taylor expansion
+$L(\theta)=L(\theta^*)+\tfrac12(\theta-\theta^*)^\top H(\theta-\theta^*)+o(\|\theta-\theta^*\|^2)$
+is governed entirely by the combined Hessian $H=\nabla^2 L(\theta^*)$, and the GD map linearizes
+to $\theta_{t+1}-\theta^*=(I-\eta H)(\theta_t-\theta^*)+o(\|\cdot\|)$. Every diagnostic we
+consider---sharpness, interpolation barriers, gradient conflict, edge-of-stability
+oscillation---depends on $\theta^*$ only through $H$. The central question thus becomes: which
+spectral condition on $H$ certifies a genuine, stable null?
+
+\paragraph{History and context.}
+Two literatures bear on this question but have not been unified. On the one hand,
+\emph{optimization and loss-landscape theory} supplies computable quantities that characterize
+whether a parameter point is a stable minimizer: sharpness $\lambda_{\max}(\nabla^2
+L)$~\cite{keskar2016large,li2018visualizing}, the edge-of-stability threshold $2/\eta$ at which
+GD becomes non-monotone~\cite{cohen2021gradient,damian2022self}, linear-interpolation error
+barriers that detect whether two solutions share a basin~\cite{goodfellow2015qualitatively,%
+garipov2018loss,frankle2020linear,wortsman2022model}, sharpness-aware
+minimization~\cite{foret2020sharpness}, and gradient-conflict / multi-objective diagnostics such
+as $\cos\varphi$ and Pareto-stationarity~\cite{yu2020gradient,liu2021conflict,sener2018multi}.
+On the other hand, \emph{alignment phenomenology} documents empirically that safety behavior is
+shallow and fragile~\cite{qi2023finetuning,qi2024safety,milliere2026normative}, that nulls are
+unstable across seeds and temperature~\cite{larsen2025instability}, and that narrow fine-tuning
+can induce broad misalignment~\cite{betley2025emergent}. The first body of work was never
+applied to alignment objectives; the second offers no geometric theory. In particular, there is
+no formal model of \emph{contradictory-objective training}---the min--max or
+maximize-versus-minimize structure that a misalignment intervention instantiates.
+
+A specific claim from the gradient-conflict literature is worth scrutiny. For two convex
+objectives, projection-based conflict resolution converges either to the optimum or to a point
+with $\cos\varphi=-1$~\cite{yu2020gradient}, and this anti-parallel fixed point is often read as
+\emph{the} signature of an artifact null. We show this reading is incomplete.
+
+\paragraph{Contributions.}
+We prove a single spectral criterion and draw out its consequences.
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt]
+  \item \textbf{Master Diagnosis Theorem} (Theorem~\ref{thm:master}). A null $\theta^*$ is
+  genuinely robust---a stable, non-oscillatory minimizer under GD with step $\eta$---if and only
+  if $\spec(H)\subset(0,2/\eta)$. Four named literature diagnostics (sharpness, interpolation
+  barrier, gradient conflict/stationarity, edge of stability) collapse to this one condition,
+  and every artifact is an eigenvalue outside the window whose position names the failure mode.
+  \item \textbf{Correction of a literature claim} (Theorem~\ref{thm:spectral}). Anti-parallel
+  gradients, $\cos\varphi=-1$, hold at \emph{both} a genuine positive-definite minimum and an
+  unstable saddle. Gradient conflict is therefore \emph{non-diagnostic}; the sign of
+  $\lambda_{\min}(H)$ is the discriminator.
+  \item \textbf{An exact contradiction-strength phase transition}
+  (Theorem~\ref{thm:phase}). For $L=w_aL_a-w_bL_b$ with $H_a,H_b\succ0$, the null is a robust
+  minimum iff the contradiction ratio $r=w_b/w_a$ is below the smallest generalized eigenvalue
+  $\mu_{\min}$ of the pencil $(H_a,H_b)$, degenerate at $r=\mu_{\min}$, and an artifact saddle
+  above it. For the literal ``maximize versus minimize the same functional'' pair the threshold
+  is $r=1$, where the combined Hessian vanishes identically: exact signal cancellation, the
+  maximal artifact null (Corollary~\ref{cor:literal}).
+  \item \textbf{A quantitative and statistical instability certificate}
+  (Theorems~\ref{thm:escape} and~\ref{thm:bayes}). The behavioral escape from an artifact saddle
+  grows as $e^{|\lambda_{\min}|t}$ under gradient flow, and a Beta--Binomial Bayes factor on
+  behavioral samples is a consistent classifier of robust versus artifact nulls.
+\end{itemize}
+Each analytic claim is verified numerically: algebraic identities hold to $10^{-13}$--$10^{-14}$,
+the escape-rate prediction matches simulation to three significant figures, and the Bayes-factor
+classifier attains accuracy $1.00$ on simulated experiments.
+
+\paragraph{Organization.}
+Section~\ref{sec:prelim} fixes notation, records the definitions and prerequisite results we use,
+and states the local quadratic reduction that makes the quadratic model general.
+Section~\ref{sec:main} contains the stall characterization (Lemma~\ref{lem:stall}), the spectral
+diagnosis and correction of the conflict claim (Theorem~\ref{thm:spectral}), the phase transition
+(Theorem~\ref{thm:phase}), the quantitative escape rate (Theorem~\ref{thm:escape}), the
+closed-form interpolation barrier (Theorem~\ref{thm:barrier}), the Bayes-factor classifier
+(Theorem~\ref{thm:bayes}), and the unifying Master Diagnosis Theorem
+(Theorem~\ref{thm:master}), each with its numerical confirmation. Section~\ref{sec:discussion}
+discusses implications, limitations, and open questions, and Section~\ref{sec:conclusion}
+concludes.

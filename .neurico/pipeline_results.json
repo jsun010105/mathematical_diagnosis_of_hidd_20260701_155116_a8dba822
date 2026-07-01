@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "stages": {
+    "resource_finder": {
+      "success": true,
+      "completion_marker": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822/.resource_finder_complete",
+      "outputs": {
+        "literature_review": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822/literature_review.md",
+        "resources_catalog": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822/resources.md",
+        "papers_dir": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822/papers",
+        "code_dir": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822/code"
+      },
+      "log_file": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822/logs/resource_finder_claude.log",
+      "transcript_file": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822/logs/resource_finder_claude_transcript.jsonl",
+      "elapsed_time": 878.9744307994843
+    },
+    "experiment_runner": {
+      "success": true,
+      "return_code": 0,
+      "elapsed_time": 1104.2072801589966,
+      "log_file": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822/logs/execution_claude.log",
+      "transcript_file": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822/logs/execution_claude_transcript.jsonl"
+    }
+  },
+  "work_dir": "/workspaces/mathematical_diagnosis_of_hidd_20260701_155116_a8dba822"
+}

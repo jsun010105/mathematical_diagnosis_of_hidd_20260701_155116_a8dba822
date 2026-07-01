@@ -1,0 +1,1747 @@
+{
+  "loss_landscape_geometry": [
+    {
+      "id": "1712.09913v3",
+      "title": "Visualizing the Loss Landscape of Neural Nets",
+      "authors": [
+        "Hao Li",
+        "Zheng Xu",
+        "Gavin Taylor",
+        "Christoph Studer"
+      ],
+      "year": 2017,
+      "cats": [
+        "cs.LG",
+        "cs.CV",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/1712.09913v3",
+      "summary": "Neural network training relies on our ability to find \"good\" minimizers of highly non-convex loss functions. It is well-known that certain network architecture designs (e.g., skip connections) produce loss functions that train easier, and well-chosen training parameters (batch size, learning rate, optimizer) produce minimizers that generalize better. However, the reasons for these differences, and their effects on the underlying loss landscape, are not well understood. In this paper, we explore the structure of neural loss functions, and the effect of loss landscapes on generalization, using a"
+    },
+    {
+      "id": "1609.04846v1",
+      "title": "A Tutorial about Random Neural Networks in Supervised Learning",
+      "authors": [
+        "Sebasti\u00e1n Basterrech",
+        "Gerardo Rubino"
+      ],
+      "year": 2016,
+      "cats": [
+        "cs.NE"
+      ],
+      "pdf": "https://arxiv.org/pdf/1609.04846v1",
+      "summary": "Random Neural Networks (RNNs) are a class of Neural Networks (NNs) that can also be seen as a specific type of queuing network. They have been successfully used in several domains during the last 25 years, as queuing networks to analyze the performance of resource sharing in many engineering areas, as learning tools and in combinatorial optimization, where they are seen as neural systems, and also as models of neurological aspects of living beings. In this article we focus on their learning capabilities, and more specifically, we present a practical guide for using the RNN to solve supervised "
+    },
+    {
+      "id": "2606.28662v1",
+      "title": "Closed-Form Steepest Descent Direction toward Flat Minima: Reducing Upper Bounds on the Loss Hessian Eigenspectrum in Neural Networks",
+      "authors": [
+        "Yuto Omae",
+        "Kazuki Sakai",
+        "Yohei Kakimoto",
+        "Makoto Sasaki"
+      ],
+      "year": 2026,
+      "cats": [
+        "cs.LG",
+        "cs.AI",
+        "cs.NE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2606.28662v1",
+      "summary": "The flatness hypothesis suggests that flatness of the loss landscape, as measured by the eigenvalues of the loss Hessian, correlates with better neural network generalization. While various algorithms reduce these eigenvalues, most focus on procedural design, leaving it unclear how data distributions and NN parameters structurally determine directions toward flat minima. Characterizing these directions analytically is generally intractable. To overcome this mathematical difficulty, recent studies derived the Wolkowicz-Styan (WS) upper bound on the maximum eigenvalue of the cross-entropy loss H"
+    },
+    {
+      "id": "2502.01654v1",
+      "title": "Predicting concentration levels of air pollutants by transfer learning and recurrent neural network",
+      "authors": [
+        "Iat Hang Fong",
+        "Tengyue Li",
+        "Simon Fong",
+        "Raymond K. Wong"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG",
+        "cs.NE",
+        "physics.ao-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2502.01654v1",
+      "summary": "Air pollution (AP) poses a great threat to human health, and people are paying more attention than ever to its prediction. Accurate prediction of AP helps people to plan for their outdoor activities and aids protecting human health. In this paper, long-short term memory (LSTM) recurrent neural networks (RNNs) have been used to predict the future concentration of air pollutants (APS) in Macau. Additionally, meteorological data and data on the concentration of APS have been utilized. Moreover, in Macau, some air quality monitoring stations (AQMSs) have less observed data in quantity, and, at the"
+    },
+    {
+      "id": "2412.10146v2",
+      "title": "Investigating generalization capabilities of neural networks by means of loss landscapes and Hessian analysis",
+      "authors": [
+        "Nikita Gabdullin"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2412.10146v2",
+      "summary": "This paper studies generalization capabilities of neural networks (NNs) using new and improved PyTorch library Loss Landscape Analysis (LLA). LLA facilitates visualization and analysis of loss landscapes along with the properties of NN Hessian. Different approaches to NN loss landscape plotting are discussed with particular focus on normalization techniques showing that conventional methods cannot always ensure correct visualization when batch normalization layers are present in NN architecture. The use of Hessian axes is shown to be able to mitigate this effect, and methods for choosing Hessi"
+    },
+    {
+      "id": "2102.00485v2",
+      "title": "Exploring the Geometry and Topology of Neural Network Loss Landscapes",
+      "authors": [
+        "Stefan Horoi",
+        "Jessie Huang",
+        "Bastian Rieck",
+        "Guillaume Lajoie"
+      ],
+      "year": 2021,
+      "cats": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2102.00485v2",
+      "summary": "Recent work has established clear links between the generalization performance of trained neural networks and the geometry of their loss landscape near the local minima to which they converge. This suggests that qualitative and quantitative examination of the loss landscape geometry could yield insights about neural network generalization performance during training. To this end, researchers have proposed visualizing the loss landscape through the use of simple dimensionality reduction techniques. However, such visualization methods have been limited by their linear nature and only capture fea"
+    },
+    {
+      "id": "1901.02302v2",
+      "title": "Visualising Basins of Attraction for the Cross-Entropy and the Squared Error Neural Network Loss Functions",
+      "authors": [
+        "Anna Sergeevna Bosman",
+        "Andries Engelbrecht",
+        "Mard\u00e9 Helbig"
+      ],
+      "year": 2019,
+      "cats": [
+        "cs.LG",
+        "cs.NE",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/1901.02302v2",
+      "summary": "Quantification of the stationary points and the associated basins of attraction of neural network loss surfaces is an important step towards a better understanding of neural network loss surfaces at large. This work proposes a novel method to visualise basins of attraction together with the associated stationary points via gradient-based random sampling. The proposed technique is used to perform an empirical study of the loss surfaces generated by two different error metrics: quadratic loss and entropic loss. The empirical observations confirm the theoretical hypothesis regarding the nature of"
+    },
+    {
+      "id": "1803.02421v2",
+      "title": "Masked Conditional Neural Networks for Audio Classification",
+      "authors": [
+        "Fady Medhat",
+        "David Chesmore",
+        "John Robinson"
+      ],
+      "year": 2018,
+      "cats": [
+        "stat.ML",
+        "cs.LG",
+        "cs.SD",
+        "eess.AS"
+      ],
+      "pdf": "https://arxiv.org/pdf/1803.02421v2",
+      "summary": "We present the ConditionaL Neural Network (CLNN) and the Masked ConditionaL Neural Network (MCLNN) designed for temporal signal recognition. The CLNN takes into consideration the temporal nature of the sound signal and the MCLNN extends upon the CLNN through a binary mask to preserve the spatial locality of the features and allows an automated exploration of the features combination analogous to hand-crafting the most relevant features for the recognition task. MCLNN has achieved competitive recognition accuracies on the GTZAN and the ISMIR2004 music datasets that surpass several state-of-the-"
+    }
+  ],
+  "mode_connectivity": [
+    {
+      "id": "1712.09913v3",
+      "title": "Visualizing the Loss Landscape of Neural Nets",
+      "authors": [
+        "Hao Li",
+        "Zheng Xu",
+        "Gavin Taylor",
+        "Christoph Studer"
+      ],
+      "year": 2017,
+      "cats": [
+        "cs.LG",
+        "cs.CV",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/1712.09913v3",
+      "summary": "Neural network training relies on our ability to find \"good\" minimizers of highly non-convex loss functions. It is well-known that certain network architecture designs (e.g., skip connections) produce loss functions that train easier, and well-chosen training parameters (batch size, learning rate, optimizer) produce minimizers that generalize better. However, the reasons for these differences, and their effects on the underlying loss landscape, are not well understood. In this paper, we explore the structure of neural loss functions, and the effect of loss landscapes on generalization, using a"
+    },
+    {
+      "id": "1609.04846v1",
+      "title": "A Tutorial about Random Neural Networks in Supervised Learning",
+      "authors": [
+        "Sebasti\u00e1n Basterrech",
+        "Gerardo Rubino"
+      ],
+      "year": 2016,
+      "cats": [
+        "cs.NE"
+      ],
+      "pdf": "https://arxiv.org/pdf/1609.04846v1",
+      "summary": "Random Neural Networks (RNNs) are a class of Neural Networks (NNs) that can also be seen as a specific type of queuing network. They have been successfully used in several domains during the last 25 years, as queuing networks to analyze the performance of resource sharing in many engineering areas, as learning tools and in combinatorial optimization, where they are seen as neural systems, and also as models of neurological aspects of living beings. In this article we focus on their learning capabilities, and more specifically, we present a practical guide for using the RNN to solve supervised "
+    },
+    {
+      "id": "1007.5016v1",
+      "title": "Percolation Approach to Study Connectivity in Living Neural Networks",
+      "authors": [
+        "Jordi Soriano",
+        "Ilan Breskin",
+        "Elisha Moses",
+        "Tsvi Tlusty"
+      ],
+      "year": 2010,
+      "cats": [
+        "q-bio.NC",
+        "cond-mat.dis-nn",
+        "physics.bio-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/1007.5016v1",
+      "summary": "We study neural connectivity in cultures of rat hippocampal neurons. We measure the neurons' response to an electric stimulation for gradual lower connectivity, and characterize the size of the giant cluster in the network. The connectivity undergoes a percolation transition described by the critical exponent $\u03b2\\simeq 0.65$. We use a theoretic approach based on bond.percolation on a graph to describe the process of disintegration of the network and extract its statistical properties. Together with numerical simulations we show that the connectivity in the neural culture is local, characterized"
+    },
+    {
+      "id": "1901.02302v2",
+      "title": "Visualising Basins of Attraction for the Cross-Entropy and the Squared Error Neural Network Loss Functions",
+      "authors": [
+        "Anna Sergeevna Bosman",
+        "Andries Engelbrecht",
+        "Mard\u00e9 Helbig"
+      ],
+      "year": 2019,
+      "cats": [
+        "cs.LG",
+        "cs.NE",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/1901.02302v2",
+      "summary": "Quantification of the stationary points and the associated basins of attraction of neural network loss surfaces is an important step towards a better understanding of neural network loss surfaces at large. This work proposes a novel method to visualise basins of attraction together with the associated stationary points via gradient-based random sampling. The proposed technique is used to perform an empirical study of the loss surfaces generated by two different error metrics: quadratic loss and entropic loss. The empirical observations confirm the theoretical hypothesis regarding the nature of"
+    },
+    {
+      "id": "2604.09412v2",
+      "title": "Sharp description of local minima in the loss landscape of high-dimensional two-layer ReLU neural networks",
+      "authors": [
+        "Jie Huang",
+        "Bruno Loureiro",
+        "Stefano Sarao Mannelli"
+      ],
+      "year": 2026,
+      "cats": [
+        "stat.ML",
+        "cond-mat.dis-nn",
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2604.09412v2",
+      "summary": "We study the population loss landscape of two-layer ReLU networks of the form $\\sum_{k=1}^K \\mathrm{ReLU}(w_k^\\top x)$ in a realisable teacher-student setting with Gaussian covariates. We show that local minima admit an exact low-dimensional representation in terms of summary statistics, yielding a sharp and interpretable characterisation of the landscape. We further establish a direct link with one-pass SGD: local minima correspond to attractive fixed points of the dynamics in summary statistics space. This perspective reveals a hierarchical organisation of minima into discrete families and s"
+    },
+    {
+      "id": "2502.01654v1",
+      "title": "Predicting concentration levels of air pollutants by transfer learning and recurrent neural network",
+      "authors": [
+        "Iat Hang Fong",
+        "Tengyue Li",
+        "Simon Fong",
+        "Raymond K. Wong"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG",
+        "cs.NE",
+        "physics.ao-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2502.01654v1",
+      "summary": "Air pollution (AP) poses a great threat to human health, and people are paying more attention than ever to its prediction. Accurate prediction of AP helps people to plan for their outdoor activities and aids protecting human health. In this paper, long-short term memory (LSTM) recurrent neural networks (RNNs) have been used to predict the future concentration of air pollutants (APS) in Macau. Additionally, meteorological data and data on the concentration of APS have been utilized. Moreover, in Macau, some air quality monitoring stations (AQMSs) have less observed data in quantity, and, at the"
+    },
+    {
+      "id": "2006.05939v1",
+      "title": "Is the Skip Connection Provable to Reform the Neural Network Loss Landscape?",
+      "authors": [
+        "Lifu Wang",
+        "Bo Shen",
+        "Ning Zhao",
+        "Zhiyuan Zhang"
+      ],
+      "year": 2020,
+      "cats": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2006.05939v1",
+      "summary": "The residual network is now one of the most effective structures in deep learning, which utilizes the skip connections to ``guarantee\" the performance will not get worse. However, the non-convexity of the neural network makes it unclear whether the skip connections do provably improve the learning ability since the nonlinearity may create many local minima. In some previous works \\cite{freeman2016topology}, it is shown that despite the non-convexity, the loss landscape of the two-layer ReLU network has good properties when the number $m$ of hidden nodes is very large. In this paper, we follow "
+    },
+    {
+      "id": "1111.1839v1",
+      "title": "Dynamo models of grand minima",
+      "authors": [
+        "Arnab Rai Choudhuri"
+      ],
+      "year": 2011,
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "pdf": "https://arxiv.org/pdf/1111.1839v1",
+      "summary": "Since a universally accepted dynamo model of grand minima does not exist at the present time, we concentrate on the physical processes which may be behind the grand minima. After summarizing the relevant observational data, we make the point that, while the usual sources of irregularities of solar cycles may be sufficient to cause a grand minimum, the solar dynamo has to operate somewhat differently from the normal to bring the Sun out of the grand minimum. We then consider three possible sources of irregularities in the solar dynamo: (i) nonlinear effects; (ii) fluctuations in the poloidal fi"
+    }
+  ],
+  "gradient_conflict_multitask": [
+    {
+      "id": "2001.06782v4",
+      "title": "Gradient Surgery for Multi-Task Learning",
+      "authors": [
+        "Tianhe Yu",
+        "Saurabh Kumar",
+        "Abhishek Gupta",
+        "Sergey Levine"
+      ],
+      "year": 2020,
+      "cats": [
+        "cs.LG",
+        "cs.CV",
+        "cs.RO",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2001.06782v4",
+      "summary": "While deep learning and deep reinforcement learning (RL) systems have demonstrated impressive results in domains such as image classification, game playing, and robotic control, data efficiency remains a major challenge. Multi-task learning has emerged as a promising approach for sharing structure across multiple tasks to enable more efficient learning. However, the multi-task setting presents a number of optimization challenges, making it difficult to realize large efficiency gains compared to learning tasks independently. The reasons why multi-task learning is so challenging compared to sing"
+    },
+    {
+      "id": "2506.06130v1",
+      "title": "Gradient Similarity Surgery in Multi-Task Deep Learning",
+      "authors": [
+        "Thomas Borsani",
+        "Andrea Rosani",
+        "Giuseppe Nicosia",
+        "Giuseppe Di Fatta"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2506.06130v1",
+      "summary": "The multi-task learning ($MTL$) paradigm aims to simultaneously learn multiple tasks within a single model capturing higher-level, more general hidden patterns that are shared by the tasks. In deep learning, a significant challenge in the backpropagation training process is the design of advanced optimisers to improve the convergence speed and stability of the gradient descent learning rule. In particular, in multi-task deep learning ($MTDL$) the multitude of tasks may generate potentially conflicting gradients that would hinder the concurrent convergence of the diverse loss functions. This ch"
+    },
+    {
+      "id": "2110.14048v2",
+      "title": "Conflict-Averse Gradient Descent for Multi-task Learning",
+      "authors": [
+        "Bo Liu",
+        "Xingchao Liu",
+        "Xiaojie Jin",
+        "Peter Stone"
+      ],
+      "year": 2021,
+      "cats": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2110.14048v2",
+      "summary": "The goal of multi-task learning is to enable more efficient learning than single task learning by sharing model structures for a diverse set of tasks. A standard multi-task learning objective is to minimize the average loss across all tasks. While straightforward, using this objective often results in much worse final performance for each task than learning them independently. A major challenge in optimizing a multi-task model is the conflicting gradients, where gradients of different task objectives are not well aligned so that following the average gradient direction can be detrimental to sp"
+    },
+    {
+      "id": "2302.11289v1",
+      "title": "Recon: Reducing Conflicting Gradients from the Root for Multi-Task Learning",
+      "authors": [
+        "Guangyuan Shi",
+        "Qimai Li",
+        "Wenlong Zhang",
+        "Jiaxin Chen"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2302.11289v1",
+      "summary": "A fundamental challenge for multi-task learning is that different tasks may conflict with each other when they are solved jointly, and a cause of this phenomenon is conflicting gradients during optimization. Recent works attempt to mitigate the influence of conflicting gradients by directly altering the gradients based on some criteria. However, our empirical study shows that ``gradient surgery'' cannot effectively reduce the occurrence of conflicting gradients. In this paper, we take a different approach to reduce conflicting gradients from the root. In essence, we investigate the task gradie"
+    },
+    {
+      "id": "2509.07252v2",
+      "title": "GCond: Gradient Conflict Resolution via Accumulation-based Stabilization for Large-Scale Multi-Task Learning",
+      "authors": [
+        "Evgeny Alves Limarenko",
+        "Anastasiia Studenikina",
+        "Svetlana Illarionova",
+        "Maxim Sharaev"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2509.07252v2",
+      "summary": "In multi-task learning (MTL), gradient conflict poses a significant challenge. Effective methods for addressing this problem, including PCGrad, CAGrad, and GradNorm, in their original implementations are computationally demanding, which significantly limits their application in modern large models such as transformers. We propose Gradient Conductor (GCond), a method that builds upon PCGrad principles by combining them with gradient accumulation and an adaptive arbitration mechanism. We evaluated GCond on self-supervised multi-task learning tasks using MobileNetV3-Small and ConvNeXt architectur"
+    },
+    {
+      "id": "2411.18615v1",
+      "title": "Proactive Gradient Conflict Mitigation in Multi-Task Learning: A Sparse Training Perspective",
+      "authors": [
+        "Zhi Zhang",
+        "Jiayi Shen",
+        "Congfeng Cao",
+        "Gaole Dai"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2411.18615v1",
+      "summary": "Advancing towards generalist agents necessitates the concurrent processing of multiple tasks using a unified model, thereby underscoring the growing significance of simultaneous model training on multiple downstream tasks. A common issue in multi-task learning is the occurrence of gradient conflict, which leads to potential competition among different tasks during joint training. This competition often results in improvements in one task at the expense of deterioration in another. Although several optimization methods have been developed to address this issue by manipulating task gradients for"
+    },
+    {
+      "id": "2410.21696v4",
+      "title": "The Effects of Multi-Task Learning on ReLU Neural Network Functions",
+      "authors": [
+        "Julia Nakhleh",
+        "Joseph Shenouda",
+        "Robert D. Nowak"
+      ],
+      "year": 2024,
+      "cats": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2410.21696v4",
+      "summary": "This paper studies the properties of solutions to multi-task shallow ReLU neural network learning problems, wherein the network is trained to fit a dataset with minimal sum of squared weights. Remarkably, the solutions learned for each individual task resemble those obtained by solving a kernel regression problem, revealing a novel connection between neural networks and kernel methods. It is known that single-task neural network learning problems are equivalent to a minimum norm interpolation problem in a non-Hilbertian Banach space, and that the solutions of such problems are generally non-un"
+    },
+    {
+      "id": "1805.00721v1",
+      "title": "Joint Surgical Gesture and Task Classification with Multi-Task and Multimodal Learning",
+      "authors": [
+        "Duygu Sarikaya",
+        "Khurshid A. Guru",
+        "Jason J. Corso"
+      ],
+      "year": 2018,
+      "cats": [
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/1805.00721v1",
+      "summary": "We propose a novel multi-modal and multi-task architecture for simultaneous low level gesture and surgical task classification in Robot Assisted Surgery (RAS) videos.Our end-to-end architecture is based on the principles of a long short-term memory network (LSTM) that jointly learns temporal dynamics on rich representations of visual and motion features, while simultaneously classifying activities of low-level gestures and surgical tasks. Our experimental results show that our approach is superior compared to an ar- chitecture that classifies the gestures and surgical tasks separately on visua"
+    }
+  ],
+  "multi_objective_optimization": [
+    {
+      "id": "2211.16881v2",
+      "title": "Generalized Deep Learning-based Proximal Gradient Descent for MR Reconstruction",
+      "authors": [
+        "Guanxiong Luo",
+        "Mengmeng Kuang",
+        "Peng Cao"
+      ],
+      "year": 2022,
+      "cats": [
+        "eess.IV",
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2211.16881v2",
+      "summary": "The data consistency for the physical forward model is crucial in inverse problems, especially in MR imaging reconstruction. The standard way is to unroll an iterative algorithm into a neural network with a forward model embedded. The forward model always changes in clinical practice, so the learning component's entanglement with the forward model makes the reconstruction hard to generalize. The deep learning-based proximal gradient descent was proposed and use a network as regularization term that is independent of the forward model, which makes it more generalizable for different MR acquisit"
+    },
+    {
+      "id": "2410.05787v2",
+      "title": "An accelerate Prediction Strategy for Dynamic Multi-Objective Optimization",
+      "authors": [
+        "Ru Lei",
+        "Lin Li",
+        "Rustam Stolkin",
+        "Bin Feng"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.NE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2410.05787v2",
+      "summary": "This paper addresses the challenge of dynamic multi-objective optimization problems (DMOPs) by introducing novel approaches for accelerating prediction strategies within the evolutionary algorithm framework. Since the objectives of DMOPs evolve over time, both the Pareto optimal set (PS) and the Pareto optimal front (PF) are dynamic. To effectively track the changes in the PS and PF in both decision and objective spaces, we propose an adaptive prediction strategy that incorporates second-order derivatives to predict and adjust the algorithms search behavior. This strategy enhances the algorith"
+    },
+    {
+      "id": "1911.05402v1",
+      "title": "Quadratic number of nodes is sufficient to learn a dataset via gradient descent",
+      "authors": [
+        "Biswarup Das",
+        "Eugene. A. Golikov"
+      ],
+      "year": 2019,
+      "cats": [
+        "math.OC",
+        "cs.LG",
+        "math.ST"
+      ],
+      "pdf": "https://arxiv.org/pdf/1911.05402v1",
+      "summary": "We prove that if an activation function satisfies some mild conditions and number of neurons in a two-layered fully connected neural network with this activation function is beyond a certain threshold, then gradient descent on quadratic loss function finds the optimal weights of input layer for global minima in linear time. This threshold value is an improvement over previously obtained values. We hypothesise that this bound cannot be improved by the method we are using in this work."
+    },
+    {
+      "id": "2506.08062v2",
+      "title": "FairDICE: Fairness-Driven Offline Multi-Objective Reinforcement Learning",
+      "authors": [
+        "Woosung Kim",
+        "Jinho Lee",
+        "Jongmin Lee",
+        "Byung-Jun Lee"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2506.08062v2",
+      "summary": "Multi-objective reinforcement learning (MORL) aims to optimize policies in the presence of conflicting objectives, where linear scalarization is commonly used to reduce vector-valued returns into scalar signals. While effective for certain preferences, this approach cannot capture fairness-oriented goals such as Nash social welfare or max-min fairness, which require nonlinear and non-additive trade-offs. Although several online algorithms have been proposed for specific fairness objectives, a unified approach for optimizing nonlinear welfare criteria in the offline setting-where learning must "
+    },
+    {
+      "id": "1605.07009v2",
+      "title": "BMOBench: Black-Box Multi-Objective Optimization Benchmarking Platform",
+      "authors": [
+        "Abdullah Al-Dujaili",
+        "S. Suresh"
+      ],
+      "year": 2016,
+      "cats": [
+        "math.OC",
+        "cs.NE"
+      ],
+      "pdf": "https://arxiv.org/pdf/1605.07009v2",
+      "summary": "This document briefly describes the Black-Box Multi-Objective Optimization Benchmarking (BMOBench) platform. It presents the test problems, evaluation procedure, and experimental setup. To this end, the BMOBench is demonstrated by comparing recent multi-objective solvers from the literature, namely SMS-EMOA, DMS, and MO-SOO."
+    },
+    {
+      "id": "2105.04026v2",
+      "title": "The Modern Mathematics of Deep Learning",
+      "authors": [
+        "Julius Berner",
+        "Philipp Grohs",
+        "Gitta Kutyniok",
+        "Philipp Petersen"
+      ],
+      "year": 2021,
+      "cats": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2105.04026v2",
+      "summary": "We describe the new field of mathematical analysis of deep learning. This field emerged around a list of research questions that were not answered within the classical framework of learning theory. These questions concern: the outstanding generalization power of overparametrized neural networks, the role of depth in deep architectures, the apparent absence of the curse of dimensionality, the surprisingly successful optimization performance despite the non-convexity of the problem, understanding what features are learned, why deep architectures perform exceptionally well in physical problems, a"
+    },
+    {
+      "id": "2306.11113v2",
+      "title": "Learn to Accumulate Evidence from All Training Samples: Theory and Practice",
+      "authors": [
+        "Deep Pandey",
+        "Qi Yu"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2306.11113v2",
+      "summary": "Evidential deep learning, built upon belief theory and subjective logic, offers a principled and computationally efficient way to turn a deterministic neural network uncertainty-aware. The resultant evidential models can quantify fine-grained uncertainty using the learned evidence. To ensure theoretically sound evidential models, the evidence needs to be non-negative, which requires special activation functions for model training and inference. This constraint often leads to inferior predictive performance compared to standard softmax models, making it challenging to extend them to many large-"
+    },
+    {
+      "id": "2111.15645v5",
+      "title": "Survey Descent: A Multipoint Generalization of Gradient Descent for Nonsmooth Optimization",
+      "authors": [
+        "X. Y. Han",
+        "Adrian S. Lewis"
+      ],
+      "year": 2021,
+      "cats": [
+        "math.OC",
+        "cs.CG",
+        "cs.LG",
+        "math.NA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2111.15645v5",
+      "summary": "For strongly convex objectives that are smooth, the classical theory of gradient descent ensures linear convergence relative to the number of gradient evaluations. An analogous nonsmooth theory is challenging. Even when the objective is smooth at every iterate, the corresponding local models are unstable and the number of cutting planes invoked by traditional remedies is difficult to bound, leading to convergences guarantees that are sublinear relative to the cumulative number of gradient evaluations. We instead propose a multipoint generalization of the gradient descent iteration for local op"
+    }
+  ],
+  "sharpness_aware_minimization": [
+    {
+      "id": "2505.08701v1",
+      "title": "Profinite properties of Coxeter groups",
+      "authors": [
+        "Sam Hughes",
+        "Philip M\u00f6ller",
+        "Olga Varghese"
+      ],
+      "year": 2025,
+      "cats": [
+        "math.GR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2505.08701v1",
+      "summary": "We prove a number of results about profinite completions of Coxeter groups. For example we prove Coxeter groups are good in the sense of Serre and that various splittings of Coxeter groups arising from actions on trees are detected by the profinite completion. As an application we prove a number of families Coxeter groups are profinitely rigid amongst Coxeter groups. We also prove that Gromov-hyperbolic FC type, large type, and odd Coxeter groups are almost profinitely rigid amongst Coxeter groups. In the appendix, Sam Fisher and Sam Hughes show that the Atiyah Conjecture holds for all Coxeter"
+    },
+    {
+      "id": "2210.06895v1",
+      "title": "GA-SAM: Gradient-Strength based Adaptive Sharpness-Aware Minimization for Improved Generalization",
+      "authors": [
+        "Zhiyuan Zhang",
+        "Ruixuan Luo",
+        "Qi Su",
+        "Xu Sun"
+      ],
+      "year": 2022,
+      "cats": [
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2210.06895v1",
+      "summary": "Recently, Sharpness-Aware Minimization (SAM) algorithm has shown state-of-the-art generalization abilities in vision tasks. It demonstrates that flat minima tend to imply better generalization abilities. However, it has some difficulty implying SAM to some natural language tasks, especially to models with drastic gradient changes, such as RNNs. In this work, we analyze the relation between the flatness of the local minimum and its generalization ability from a novel and straightforward theoretical perspective. We propose that the shift of the training and test distributions can be equivalently"
+    },
+    {
+      "id": "2210.12864v1",
+      "title": "K-SAM: Sharpness-Aware Minimization at the Speed of SGD",
+      "authors": [
+        "Renkun Ni",
+        "Ping-yeh Chiang",
+        "Jonas Geiping",
+        "Micah Goldblum"
+      ],
+      "year": 2022,
+      "cats": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2210.12864v1",
+      "summary": "Sharpness-Aware Minimization (SAM) has recently emerged as a robust technique for improving the accuracy of deep neural networks. However, SAM incurs a high computational cost in practice, requiring up to twice as much computation as vanilla SGD. The computational challenge posed by SAM arises because each iteration requires both ascent and descent steps and thus double the gradient computations. To address this challenge, we propose to compute gradients in both stages of SAM on only the top-k samples with highest loss. K-SAM is simple and extremely easy-to-implement while providing significan"
+    },
+    {
+      "id": "2601.10251v1",
+      "title": "X-SAM: Boosting Sharpness-Aware Minimization with Dominant-Eigenvector Gradient Correction",
+      "authors": [
+        "Hongru Duan",
+        "Yongle Chen",
+        "Lei Guan"
+      ],
+      "year": 2026,
+      "cats": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2601.10251v1",
+      "summary": "Sharpness-Aware Minimization (SAM) aims to improve generalization by minimizing a worst-case perturbed loss over a small neighborhood of model parameters. However, during training, its optimization behavior does not always align with theoretical expectations, since both sharp and flat regions may yield a small perturbed loss. In such cases, the gradient may still point toward sharp regions, failing to achieve the intended effect of SAM. To address this issue, we investigate SAM from a spectral and geometric perspective: specifically, we utilize the angle between the gradient and the leading ei"
+    },
+    {
+      "id": "2505.01660v2",
+      "title": "Focal-SAM: Focal Sharpness-Aware Minimization for Long-Tailed Classification",
+      "authors": [
+        "Sicong Li",
+        "Qianqian Xu",
+        "Zhiyong Yang",
+        "Zitai Wang"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2505.01660v2",
+      "summary": "Real-world datasets often follow a long-tailed distribution, making generalization to tail classes difficult. Recent methods resorted to long-tail variants of Sharpness-Aware Minimization (SAM), such as ImbSAM and CC-SAM, to improve generalization by flattening the loss landscape. However, these attempts face a trade-off between computational efficiency and control over the loss landscape. On the one hand, ImbSAM is efficient but offers only coarse control as it excludes head classes from the SAM process. On the other hand, CC-SAM provides fine-grained control through class-dependent perturbat"
+    },
+    {
+      "id": "2502.08448v1",
+      "title": "Monge SAM: Robust Reparameterization-Invariant Sharpness-Aware Minimization Based on Loss Geometry",
+      "authors": [
+        "Albert Kj\u00f8ller Jacobsen",
+        "Georgios Arvanitidis"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2502.08448v1",
+      "summary": "Recent studies on deep neural networks show that flat minima of the loss landscape correlate with improved generalization. Sharpness-aware minimization (SAM) efficiently finds flat regions by updating the parameters according to the gradient at an adversarial perturbation. The perturbation depends on the Euclidean metric, making SAM non-invariant under reparametrizations, which blurs sharpness and generalization. We propose Monge SAM (M-SAM), a reparametrization invariant version of SAM by considering a Riemannian metric in the parameter space induced naturally by the loss surface. Compared to"
+    },
+    {
+      "id": "2312.13555v2",
+      "title": "CR-SAM: Curvature Regularized Sharpness-Aware Minimization",
+      "authors": [
+        "Tao Wu",
+        "Tie Luo",
+        "Donald C. Wunsch"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2312.13555v2",
+      "summary": "The capacity to generalize to future unseen data stands as one of the utmost crucial attributes of deep neural networks. Sharpness-Aware Minimization (SAM) aims to enhance the generalizability by minimizing worst-case loss using one-step gradient ascent as an approximation. However, as training progresses, the non-linearity of the loss landscape increases, rendering one-step gradient ascent less effective. On the other hand, multi-step gradient ascent will incur higher training cost. In this paper, we introduce a normalized Hessian trace to accurately measure the curvature of loss landscape on"
+    },
+    {
+      "id": "2603.13115v1",
+      "title": "ZO-SAM: Zero-Order Sharpness-Aware Minimization for Efficient Sparse Training",
+      "authors": [
+        "Jie Ji",
+        "Gen Li",
+        "Kaiyuan Deng",
+        "Fatemeh Afghah"
+      ],
+      "year": 2026,
+      "cats": [
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2603.13115v1",
+      "summary": "Deep learning models, despite their impressive achievements, suffer from high computational costs and memory requirements, limiting their usability in resource-constrained environments. Sparse neural networks significantly alleviate these constraints by dramatically reducing parameter count and computational overhead. However, existing sparse training methods often experience chaotic and noisy gradient signals, severely hindering convergence and generalization performance, particularly at high sparsity levels. To tackle this critical challenge, we propose Zero-Order Sharpness-Aware Minimizatio"
+    }
+  ],
+  "edge_of_stability": [
+    {
+      "id": "2103.10093v1",
+      "title": "Conjectures on Convergence and Scalar Curvature",
+      "authors": [
+        "Christina Sormani",
+        "Participants at the IAS Emerging Topics Workshop on Scalar Curvature",
+        " Convergence"
+      ],
+      "year": 2021,
+      "cats": [
+        "math.DG",
+        "gr-qc",
+        "math.MG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2103.10093v1",
+      "summary": "Here we survey the compactness and geometric stability conjectures formulated by the participants at the 2018 IAS Emerging Topics Workshop on {\\em Scalar Curvature and Convergence}. We have tried to survey all the progress towards these conjectures as well as related examples, although it is impossible to cover everything. We focus primarily on sequences of compact Riemannian manifolds with nonnegative scalar curvature and their limit spaces. Christina Sormani is grateful to have had the opportunity to write up our ideas and has done her best to credit everyone involved within the paper even t"
+    },
+    {
+      "id": "2510.17506v1",
+      "title": "Convergence Rates for Gradient Descent on the Edge of Stability in Overparametrised Least Squares",
+      "authors": [
+        "Lachlan Ewen MacDonald",
+        "Hancheng Min",
+        "Leandro Palma",
+        "Salma Tarmoun"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG",
+        "math.OC"
+      ],
+      "pdf": "https://arxiv.org/pdf/2510.17506v1",
+      "summary": "Classical optimisation theory guarantees monotonic objective decrease for gradient descent (GD) when employed in a small step size, or ``stable\", regime. In contrast, gradient descent on neural networks is frequently performed in a large step size regime called the ``edge of stability\", in which the objective decreases non-monotonically with an observed implicit bias towards flat minima. In this paper, we take a step toward quantifying this phenomenon by providing convergence rates for gradient descent with large learning rates in an overparametrised least squares setting. The key insight behi"
+    },
+    {
+      "id": "2110.06573v2",
+      "title": "A Parametric and Feasibility Study for Data Sampling of the Dynamic Mode Decomposition--Range, Resolution, and Universal Convergence States",
+      "authors": [
+        "Cruz Y. Li",
+        "Zengshun Chen",
+        "Tim K. T. Tse",
+        "Asiri Umenga Weerasuriya"
+      ],
+      "year": 2021,
+      "cats": [
+        "physics.flu-dyn",
+        "nlin.CD"
+      ],
+      "pdf": "https://arxiv.org/pdf/2110.06573v2",
+      "summary": "Scientific research and engineering practice often require the modeling and decomposition of nonlinear systems. The Dynamic Mode Decomposition (DMD) is a novel Koopman-based technique that effectively dissects high-dimensional nonlinear systems into periodically distinct constituents on reduced-order subspaces. As a novel mathematical hatchling, the DMD bears vast potentials yet an equal degree of unknown. This serial effort investigates the nuances of DMD sampling with an engineering-oriented emphasis. This Part I aimed at elucidating how sampling range and resolution affect the convergence o"
+    },
+    {
+      "id": "2306.16361v2",
+      "title": "Beyond NTK with Vanilla Gradient Descent: A Mean-Field Analysis of Neural Networks with Polynomial Width, Samples, and Time",
+      "authors": [
+        "Arvind Mahankali",
+        "Jeff Z. Haochen",
+        "Kefan Dong",
+        "Margalit Glasgow"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2306.16361v2",
+      "summary": "Despite recent theoretical progress on the non-convex optimization of two-layer neural networks, it is still an open question whether gradient descent on neural networks without unnatural modifications can achieve better sample complexity than kernel methods. This paper provides a clean mean-field analysis of projected gradient flow on polynomial-width two-layer neural networks. Different from prior works, our analysis does not require unnatural modifications of the optimization algorithm. We prove that with sample size $n = O(d^{3.1})$ where $d$ is the dimension of the inputs, the network tra"
+    },
+    {
+      "id": "1411.3958v3",
+      "title": "Edge-state enhanced transport in a 2-dimensional quantum walk",
+      "authors": [
+        "Janos K. Asboth",
+        "Jonathan M. Edge"
+      ],
+      "year": 2014,
+      "cats": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/1411.3958v3",
+      "summary": "Quantum walks on translation invariant regular graphs spread quadratically faster than their classical counterparts. The same coherence that gives them this quantum speedup inhibits, or even stops their spread in the presence of disorder. We ask how to create an efficient transport channel from a fixed source site (A) to fixed target site (B) in a disordered 2-dimensional discrete-time quantum walk by cutting some of the links. We show that the somewhat counterintuitive strategy of cutting links along a single line connecting A to B creates such a channel. The efficient transport along the cut"
+    },
+    {
+      "id": "2604.02653v2",
+      "title": "Product-Stability: Provable Convergence for Gradient Descent on the Edge of Stability",
+      "authors": [
+        "Eric Gan"
+      ],
+      "year": 2026,
+      "cats": [
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2604.02653v2",
+      "summary": "Empirically, modern deep learning training often occurs at the Edge of Stability (EoS), where the sharpness of the loss exceeds the threshold below which classical convergence analysis applies. Despite recent progress, existing theoretical explanations of EoS either rely on restrictive assumptions or focus on specific squared-loss-type objectives. In this work, we introduce and study a structural property of loss functions that we term product-stability. We show that for losses with product-stable minima, gradient descent applied to objectives of the form $(x,y) \\mapsto l(xy)$ can provably con"
+    },
+    {
+      "id": "2209.15594v2",
+      "title": "Self-Stabilization: The Implicit Bias of Gradient Descent at the Edge of Stability",
+      "authors": [
+        "Alex Damian",
+        "Eshaan Nichani",
+        "Jason D. Lee"
+      ],
+      "year": 2022,
+      "cats": [
+        "cs.LG",
+        "cs.IT",
+        "math.OC",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2209.15594v2",
+      "summary": "Traditional analyses of gradient descent show that when the largest eigenvalue of the Hessian, also known as the sharpness $S(\u03b8)$, is bounded by $2/\u03b7$, training is \"stable\" and the training loss decreases monotonically. Recent works, however, have observed that this assumption does not hold when training modern neural networks with full batch or large batch gradient descent. Most recently, Cohen et al. (2021) observed two important phenomena. The first, dubbed progressive sharpening, is that the sharpness steadily increases throughout training until it reaches the instability cutoff $2/\u03b7$. The"
+    },
+    {
+      "id": "2201.04232v3",
+      "title": "Stochastic Gradient Descent for Barycenters in Wasserstein Space",
+      "authors": [
+        "Julio Backhoff-Veraguas",
+        "Joaquin Fontbona",
+        "Gonzalo Rios",
+        "Felipe Tobar"
+      ],
+      "year": 2022,
+      "cats": [
+        "math.OC",
+        "math.PR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2201.04232v3",
+      "summary": "We present and study a novel algorithm for the computation of 2-Wasserstein population barycenters of absolutely continuous probability measures on Euclidean space. The proposed method can be seen as a stochastic gradient descent procedure in the 2-Wasserstein space, as well as a manifestation of a Law of Large Numbers therein. The algorithm aims at finding a Karcher mean or critical point in this setting, and can be implemented ``online\", sequentially using i.i.d. random measures sampled from the population law. We provide natural sufficient conditions for this algorithm to a.s. converge in t"
+    }
+  ],
+  "emergent_misalignment": [
+    {
+      "id": "2312.10793v3",
+      "title": "Demystifying Instruction Mixing for Fine-tuning Large Language Models",
+      "authors": [
+        "Renxi Wang",
+        "Haonan Li",
+        "Minghao Wu",
+        "Yuxia Wang"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2312.10793v3",
+      "summary": "Instruction tuning significantly enhances the performance of large language models (LLMs) across various tasks. However, the procedure to optimizing the mixing of instruction datasets for LLM fine-tuning is still poorly understood. This study categorizes instructions into three primary types: NLP downstream tasks, coding, and general chat. We explore the effects of instruction tuning on different combinations of datasets on LLM performance, and find that certain instruction types are more advantageous for specific applications but can negatively impact other areas. This work provides insights "
+    },
+    {
+      "id": "2110.06500v2",
+      "title": "Differentially Private Fine-tuning of Language Models",
+      "authors": [
+        "Da Yu",
+        "Saurabh Naik",
+        "Arturs Backurs",
+        "Sivakanth Gopi"
+      ],
+      "year": 2021,
+      "cats": [
+        "cs.LG",
+        "cs.CL",
+        "cs.CR",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2110.06500v2",
+      "summary": "We give simpler, sparser, and faster algorithms for differentially private fine-tuning of large-scale pre-trained language models, which achieve the state-of-the-art privacy versus utility tradeoffs on many standard NLP tasks. We propose a meta-framework for this problem, inspired by the recent success of highly parameter-efficient methods for fine-tuning. Our experiments show that differentially private adaptations of these approaches outperform previous private algorithms in three important dimensions: utility, privacy, and the computational and memory cost of private training. On many commo"
+    },
+    {
+      "id": "2402.11651v2",
+      "title": "Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents",
+      "authors": [
+        "Renxi Wang",
+        "Haonan Li",
+        "Xudong Han",
+        "Yixuan Zhang"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2402.11651v2",
+      "summary": "Large language models (LLMs) have achieved success in acting as agents, which interact with environments through tools such as search engines. However, LLMs are optimized for language generation instead of tool use during training or alignment, limiting their effectiveness as agents. To resolve this problem, previous work has first collected interaction trajectories between LLMs and environments, using only trajectories that successfully finished the task to fine-tune smaller models, making fine-tuning data scarce and acquiring it both difficult and costly. Discarding failed trajectories also "
+    },
+    {
+      "id": "2602.08239v1",
+      "title": "Linearization Explains Fine-Tuning in Large Language Models",
+      "authors": [
+        "Zahra Rahimi Afzal",
+        "Tara Esmaeilbeig",
+        "Mojtaba Soltanalian",
+        "Mesrob I. Ohannessian"
+      ],
+      "year": 2026,
+      "cats": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2602.08239v1",
+      "summary": "Parameter-Efficient Fine-Tuning (PEFT) is a popular class of techniques that strive to adapt large models in a scalable and resource-efficient manner. Yet, the mechanisms underlying their training performance and generalization remain underexplored. In this paper, we provide several insights into such fine-tuning through the lens of linearization. Fine-tuned models are often implicitly encouraged to remain close to the pretrained model. By making this explicit, using an Euclidean distance inductive bias in parameter space, we show that fine-tuning dynamics become equivalent to learning with th"
+    },
+    {
+      "id": "2403.00946v3",
+      "title": "Fine-tuning with Very Large Dropout",
+      "authors": [
+        "Jianyu Zhang",
+        "L\u00e9on Bottou"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2403.00946v3",
+      "summary": "It is impossible today to pretend that the practice of machine learning is always compatible with the idea that training and testing data follow the same distribution. Several authors have recently used ensemble techniques to show how scenarios involving multiple data distributions are best served by representations that are both richer than those obtained by regularizing for the best in-distribution performance, and richer than those obtained under the influence of the implicit sparsity bias of common stochastic gradient procedures.   This contribution investigates the use of very high dropou"
+    },
+    {
+      "id": "2304.12244v3",
+      "title": "WizardLM: Empowering large pre-trained language models to follow complex instructions",
+      "authors": [
+        "Can Xu",
+        "Qingfeng Sun",
+        "Kai Zheng",
+        "Xiubo Geng"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2304.12244v3",
+      "summary": "Training large language models (LLMs) with open-domain instruction following data brings colossal success. However, manually creating such instruction data is very time-consuming and labor-intensive. Moreover, humans may struggle to produce high-complexity instructions. In this paper, we show an avenue for creating large amounts of instruction data with varying levels of complexity using LLM instead of humans. Starting with an initial set of instructions, we use our proposed Evol-Instruct to rewrite them step by step into more complex instructions. Then, we mix all generated instruction data t"
+    },
+    {
+      "id": "2308.16118v2",
+      "title": "Response: Emergent analogical reasoning in large language models",
+      "authors": [
+        "Damian Hodel",
+        "Jevin West"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2308.16118v2",
+      "summary": "In their recent Nature Human Behaviour paper, \"Emergent analogical reasoning in large language models,\" (Webb, Holyoak, and Lu, 2023) the authors argue that \"large language models such as GPT-3 have acquired an emergent ability to find zero-shot solutions to a broad range of analogy problems.\" In this response, we provide counterexamples of the letter string analogies. In our tests, GPT-3 fails to solve simplest variations of the original tasks, whereas human performance remains consistently high across all modified versions. Zero-shot reasoning is an extraordinary claim that requires extraord"
+    },
+    {
+      "id": "2508.04848v1",
+      "title": "Large Language Models Reasoning Abilities Under Non-Ideal Conditions After RL-Fine-Tuning",
+      "authors": [
+        "Chang Tian",
+        "Matthew B. Blaschko",
+        "Mingzhe Xing",
+        "Xiuxing Li"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2508.04848v1",
+      "summary": "Reinforcement learning (RL) has become a key technique for enhancing the reasoning abilities of large language models (LLMs), with policy-gradient algorithms dominating the post-training stage because of their efficiency and effectiveness. However, most existing benchmarks evaluate large-language-model reasoning under idealized settings, overlooking performance in realistic, non-ideal scenarios. We identify three representative non-ideal scenarios with practical relevance: summary inference, fine-grained noise suppression, and contextual filtering. We introduce a new research direction guided "
+    }
+  ],
+  "safety_finetuning_robustness": [
+    {
+      "id": "2312.10793v3",
+      "title": "Demystifying Instruction Mixing for Fine-tuning Large Language Models",
+      "authors": [
+        "Renxi Wang",
+        "Haonan Li",
+        "Minghao Wu",
+        "Yuxia Wang"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2312.10793v3",
+      "summary": "Instruction tuning significantly enhances the performance of large language models (LLMs) across various tasks. However, the procedure to optimizing the mixing of instruction datasets for LLM fine-tuning is still poorly understood. This study categorizes instructions into three primary types: NLP downstream tasks, coding, and general chat. We explore the effects of instruction tuning on different combinations of datasets on LLM performance, and find that certain instruction types are more advantageous for specific applications but can negatively impact other areas. This work provides insights "
+    },
+    {
+      "id": "2307.08487v3",
+      "title": "Latent Jailbreak: A Benchmark for Evaluating Text Safety and Output Robustness of Large Language Models",
+      "authors": [
+        "Huachuan Qiu",
+        "Shuai Zhang",
+        "Anqi Li",
+        "Hongliang He"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2307.08487v3",
+      "summary": "Considerable research efforts have been devoted to ensuring that large language models (LLMs) align with human values and generate safe text. However, an excessive focus on sensitivity to certain topics can compromise the model's robustness in following instructions, thereby impacting its overall performance in completing tasks. Previous benchmarks for jailbreaking LLMs have primarily focused on evaluating the safety of the models without considering their robustness. In this paper, we propose a benchmark that assesses both the safety and robustness of LLMs, emphasizing the need for a balanced"
+    },
+    {
+      "id": "2309.02144v1",
+      "title": "Making Large Language Models Better Reasoners with Alignment",
+      "authors": [
+        "Peiyi Wang",
+        "Lei Li",
+        "Liang Chen",
+        "Feifan Song"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2309.02144v1",
+      "summary": "Reasoning is a cognitive process of using evidence to reach a sound conclusion. The reasoning capability is essential for large language models (LLMs) to serve as the brain of the artificial general intelligence agent. Recent studies reveal that fine-tuning LLMs on data with the chain of thought (COT) reasoning process can significantly enhance their reasoning capabilities. However, we find that the fine-tuned LLMs suffer from an \\textit{Assessment Misalignment} problem, i.e., they frequently assign higher scores to subpar COTs, leading to potential limitations in their reasoning abilities. To"
+    },
+    {
+      "id": "2310.00905v2",
+      "title": "All Languages Matter: On the Multilingual Safety of Large Language Models",
+      "authors": [
+        "Wenxuan Wang",
+        "Zhaopeng Tu",
+        "Chang Chen",
+        "Youliang Yuan"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2310.00905v2",
+      "summary": "Safety lies at the core of developing and deploying large language models (LLMs). However, previous safety benchmarks only concern the safety in one language, e.g. the majority language in the pretraining data such as English. In this work, we build the first multilingual safety benchmark for LLMs, XSafety, in response to the global deployment of LLMs in practice. XSafety covers 14 kinds of commonly used safety issues across 10 languages that span several language families. We utilize XSafety to empirically study the multilingual safety for 4 widely-used LLMs, including both close-API and open"
+    },
+    {
+      "id": "2402.11651v2",
+      "title": "Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents",
+      "authors": [
+        "Renxi Wang",
+        "Haonan Li",
+        "Xudong Han",
+        "Yixuan Zhang"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2402.11651v2",
+      "summary": "Large language models (LLMs) have achieved success in acting as agents, which interact with environments through tools such as search engines. However, LLMs are optimized for language generation instead of tool use during training or alignment, limiting their effectiveness as agents. To resolve this problem, previous work has first collected interaction trajectories between LLMs and environments, using only trajectories that successfully finished the task to fine-tune smaller models, making fine-tuning data scarce and acquiring it both difficult and costly. Discarding failed trajectories also "
+    },
+    {
+      "id": "2110.06500v2",
+      "title": "Differentially Private Fine-tuning of Language Models",
+      "authors": [
+        "Da Yu",
+        "Saurabh Naik",
+        "Arturs Backurs",
+        "Sivakanth Gopi"
+      ],
+      "year": 2021,
+      "cats": [
+        "cs.LG",
+        "cs.CL",
+        "cs.CR",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2110.06500v2",
+      "summary": "We give simpler, sparser, and faster algorithms for differentially private fine-tuning of large-scale pre-trained language models, which achieve the state-of-the-art privacy versus utility tradeoffs on many standard NLP tasks. We propose a meta-framework for this problem, inspired by the recent success of highly parameter-efficient methods for fine-tuning. Our experiments show that differentially private adaptations of these approaches outperform previous private algorithms in three important dimensions: utility, privacy, and the computational and memory cost of private training. On many commo"
+    },
+    {
+      "id": "2505.22037v1",
+      "title": "Jailbreak Distillation: Renewable Safety Benchmarking",
+      "authors": [
+        "Jingyu Zhang",
+        "Ahmed Elgohary",
+        "Xiawei Wang",
+        "A S M Iftekhar"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.CL",
+        "cs.CR",
+        "cs.SE"
+      ],
+      "pdf": "https://arxiv.org/pdf/2505.22037v1",
+      "summary": "Large language models (LLMs) are rapidly deployed in critical applications, raising urgent needs for robust safety benchmarking. We propose Jailbreak Distillation (JBDistill), a novel benchmark construction framework that \"distills\" jailbreak attacks into high-quality and easily-updatable safety benchmarks. JBDistill utilizes a small set of development models and existing jailbreak attack algorithms to create a candidate prompt pool, then employs prompt selection algorithms to identify an effective subset of prompts as safety benchmarks. JBDistill addresses challenges in existing safety evalua"
+    },
+    {
+      "id": "2602.08239v1",
+      "title": "Linearization Explains Fine-Tuning in Large Language Models",
+      "authors": [
+        "Zahra Rahimi Afzal",
+        "Tara Esmaeilbeig",
+        "Mojtaba Soltanalian",
+        "Mesrob I. Ohannessian"
+      ],
+      "year": 2026,
+      "cats": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2602.08239v1",
+      "summary": "Parameter-Efficient Fine-Tuning (PEFT) is a popular class of techniques that strive to adapt large models in a scalable and resource-efficient manner. Yet, the mechanisms underlying their training performance and generalization remain underexplored. In this paper, we provide several insights into such fine-tuning through the lens of linearization. Fine-tuned models are often implicitly encouraged to remain close to the pretrained model. By making this explicit, using an Euclidean distance inductive bias in parameter space, we show that fine-tuning dynamics become equivalent to learning with th"
+    }
+  ],
+  "convergence_nonconvex": [
+    {
+      "id": "2103.10093v1",
+      "title": "Conjectures on Convergence and Scalar Curvature",
+      "authors": [
+        "Christina Sormani",
+        "Participants at the IAS Emerging Topics Workshop on Scalar Curvature",
+        " Convergence"
+      ],
+      "year": 2021,
+      "cats": [
+        "math.DG",
+        "gr-qc",
+        "math.MG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2103.10093v1",
+      "summary": "Here we survey the compactness and geometric stability conjectures formulated by the participants at the 2018 IAS Emerging Topics Workshop on {\\em Scalar Curvature and Convergence}. We have tried to survey all the progress towards these conjectures as well as related examples, although it is impossible to cover everything. We focus primarily on sequences of compact Riemannian manifolds with nonnegative scalar curvature and their limit spaces. Christina Sormani is grateful to have had the opportunity to write up our ideas and has done her best to credit everyone involved within the paper even t"
+    },
+    {
+      "id": "1704.07953v2",
+      "title": "Linear Convergence of Accelerated Stochastic Gradient Descent for Nonconvex Nonsmooth Optimization",
+      "authors": [
+        "Feihu Huang",
+        "Songcan Chen"
+      ],
+      "year": 2017,
+      "cats": [
+        "math.OC",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/1704.07953v2",
+      "summary": "In this paper, we study the stochastic gradient descent (SGD) method for the nonconvex nonsmooth optimization, and propose an accelerated SGD method by combining the variance reduction technique with Nesterov's extrapolation technique. Moreover, based on the local error bound condition, we establish the linear convergence of our method to obtain a stationary point of the nonconvex optimization. In particular, we prove that not only the sequence generated linearly converges to a stationary point of the problem, but also the corresponding sequence of objective values is linearly convergent. Fina"
+    },
+    {
+      "id": "2201.04232v3",
+      "title": "Stochastic Gradient Descent for Barycenters in Wasserstein Space",
+      "authors": [
+        "Julio Backhoff-Veraguas",
+        "Joaquin Fontbona",
+        "Gonzalo Rios",
+        "Felipe Tobar"
+      ],
+      "year": 2022,
+      "cats": [
+        "math.OC",
+        "math.PR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2201.04232v3",
+      "summary": "We present and study a novel algorithm for the computation of 2-Wasserstein population barycenters of absolutely continuous probability measures on Euclidean space. The proposed method can be seen as a stochastic gradient descent procedure in the 2-Wasserstein space, as well as a manifestation of a Law of Large Numbers therein. The algorithm aims at finding a Karcher mean or critical point in this setting, and can be implemented ``online\", sequentially using i.i.d. random measures sampled from the population law. We provide natural sufficient conditions for this algorithm to a.s. converge in t"
+    },
+    {
+      "id": "2508.16540v1",
+      "title": "Escaping Saddle Points via Curvature-Calibrated Perturbations: A Complete Analysis with Explicit Constants and Empirical Validation",
+      "authors": [
+        "Faruk Alpay",
+        "Hamdi Alakkad"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG",
+        "math.OC",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2508.16540v1",
+      "summary": "We present a comprehensive theoretical analysis of first-order methods for escaping strict saddle points in smooth non-convex optimization. Our main contribution is a Perturbed Saddle-escape Descent (PSD) algorithm with fully explicit constants and a rigorous separation between gradient-descent and saddle-escape phases. For a function $f:\\mathbb{R}^d\\to\\mathbb{R}$ with $\\ell$-Lipschitz gradient and $\u03c1$-Lipschitz Hessian, we prove that PSD finds an $(\u03b5,\\sqrt{\u03c1\u03b5})$-approximate second-order stationary point with high probability using at most $O(\\ell\u0394_f/\u03b5^2)$ gradient evaluations for the descent "
+    },
+    {
+      "id": "2406.17506v2",
+      "title": "Exact worst-case convergence rates of gradient descent: a complete analysis for all constant stepsizes over nonconvex and convex functions",
+      "authors": [
+        "Teodor Rotaru",
+        "Fran\u00e7ois Glineur",
+        "Panagiotis Patrinos"
+      ],
+      "year": 2024,
+      "cats": [
+        "math.OC"
+      ],
+      "pdf": "https://arxiv.org/pdf/2406.17506v2",
+      "summary": "We consider gradient descent with constant stepsizes and derive exact worst-case convergence rates on the minimum gradient norm of the iterates. Our analysis covers all possible stepsizes and arbitrary upper/lower bounds on the curvature of the objective function, thus including convex, strongly convex and weakly convex (hypoconvex) objective functions.   Among the challenging parts of the analysis, we note the necessity to exploit dependencies between non-consecutive iterates. While this complicates the proofs to some extent, it enables us to achieve an exact full-range analysis of gradient d"
+    },
+    {
+      "id": "2604.23613v2",
+      "title": "High-Probability Guarantees for Random Zeroth-Order (Stochastic) Gradient Descent",
+      "authors": [
+        "Haishan Ye"
+      ],
+      "year": 2026,
+      "cats": [
+        "math.OC"
+      ],
+      "pdf": "https://arxiv.org/pdf/2604.23613v2",
+      "summary": "Zeroth-order optimization aims to minimize an objective function using only function evaluations, and is therefore fundamental in black-box optimization, hyperparameter tuning, bandit learning, and adversarial machine learning. While classical zeroth-order methods are well understood in expectation, much less is known about their high-probability behavior, especially for smooth and strongly convex objectives. In this paper, we establish high-probability convergence guarantees for random zeroth-order gradient descent in both deterministic and stochastic settings. For deterministic $L$-smooth an"
+    },
+    {
+      "id": "2003.02818v5",
+      "title": "Distributed Stochastic Gradient Descent: Nonconvexity, Nonsmoothness, and Convergence to Local Minima",
+      "authors": [
+        "Brian Swenson",
+        "Ryan Murray",
+        "H. Vincent Poor",
+        "Soummya Kar"
+      ],
+      "year": 2020,
+      "cats": [
+        "math.OC"
+      ],
+      "pdf": "https://arxiv.org/pdf/2003.02818v5",
+      "summary": "In centralized settings, it is well known that stochastic gradient descent (SGD) avoids saddle points and converges to local minima in nonconvex problems. However, similar guarantees are lacking for distributed first-order algorithms. The paper studies distributed stochastic gradient descent (D-SGD)--a simple network-based implementation of SGD. Conditions under which D-SGD avoids saddle points and converges to local minima are studied. First, we consider the problem of computing critical points. Assuming loss functions are nonconvex and possibly nonsmooth, it is shown that, for each fixed ini"
+    },
+    {
+      "id": "1805.07960v2",
+      "title": "Stochastic Gradient Descent for Stochastic Doubly-Nonconvex Composite Optimization",
+      "authors": [
+        "Takayuki Kawashima",
+        "Hironori Fujisawa"
+      ],
+      "year": 2018,
+      "cats": [
+        "stat.ML",
+        "cs.LG",
+        "math.OC"
+      ],
+      "pdf": "https://arxiv.org/pdf/1805.07960v2",
+      "summary": "The stochastic gradient descent has been widely used for solving composite optimization problems in big data analyses. Many algorithms and convergence properties have been developed. The composite functions were convex primarily and gradually nonconvex composite functions have been adopted to obtain more desirable properties. The convergence properties have been investigated, but only when either of composite functions is nonconvex. There is no convergence property when both composite functions are nonconvex, which is named the \\textit{doubly-nonconvex} case.To overcome this difficulty, we ass"
+    }
+  ],
+  "gradient_dynamics_llm": [
+    {
+      "id": "2304.12244v3",
+      "title": "WizardLM: Empowering large pre-trained language models to follow complex instructions",
+      "authors": [
+        "Can Xu",
+        "Qingfeng Sun",
+        "Kai Zheng",
+        "Xiubo Geng"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2304.12244v3",
+      "summary": "Training large language models (LLMs) with open-domain instruction following data brings colossal success. However, manually creating such instruction data is very time-consuming and labor-intensive. Moreover, humans may struggle to produce high-complexity instructions. In this paper, we show an avenue for creating large amounts of instruction data with varying levels of complexity using LLM instead of humans. Starting with an initial set of instructions, we use our proposed Evol-Instruct to rewrite them step by step into more complex instructions. Then, we mix all generated instruction data t"
+    },
+    {
+      "id": "2402.11651v2",
+      "title": "Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents",
+      "authors": [
+        "Renxi Wang",
+        "Haonan Li",
+        "Xudong Han",
+        "Yixuan Zhang"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2402.11651v2",
+      "summary": "Large language models (LLMs) have achieved success in acting as agents, which interact with environments through tools such as search engines. However, LLMs are optimized for language generation instead of tool use during training or alignment, limiting their effectiveness as agents. To resolve this problem, previous work has first collected interaction trajectories between LLMs and environments, using only trajectories that successfully finished the task to fine-tune smaller models, making fine-tuning data scarce and acquiring it both difficult and costly. Discarding failed trajectories also "
+    },
+    {
+      "id": "2503.21676v2",
+      "title": "How do language models learn facts? Dynamics, curricula and hallucinations",
+      "authors": [
+        "Nicolas Zucchet",
+        "J\u00f6rg Bornschein",
+        "Stephanie Chan",
+        "Andrew Lampinen"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2503.21676v2",
+      "summary": "Large language models accumulate vast knowledge during pre-training, yet the dynamics governing this acquisition remain poorly understood. This work investigates the learning dynamics of language models on a synthetic factual recall task, uncovering three key findings: First, language models learn in three phases, exhibiting a performance plateau before acquiring precise factual knowledge. Mechanistically, this plateau coincides with the formation of attention-based circuits that support recall. Second, the training data distribution significantly impacts learning dynamics, as imbalanced distr"
+    },
+    {
+      "id": "2111.15645v5",
+      "title": "Survey Descent: A Multipoint Generalization of Gradient Descent for Nonsmooth Optimization",
+      "authors": [
+        "X. Y. Han",
+        "Adrian S. Lewis"
+      ],
+      "year": 2021,
+      "cats": [
+        "math.OC",
+        "cs.CG",
+        "cs.LG",
+        "math.NA"
+      ],
+      "pdf": "https://arxiv.org/pdf/2111.15645v5",
+      "summary": "For strongly convex objectives that are smooth, the classical theory of gradient descent ensures linear convergence relative to the number of gradient evaluations. An analogous nonsmooth theory is challenging. Even when the objective is smooth at every iterate, the corresponding local models are unstable and the number of cutting planes invoked by traditional remedies is difficult to bound, leading to convergences guarantees that are sublinear relative to the cumulative number of gradient evaluations. We instead propose a multipoint generalization of the gradient descent iteration for local op"
+    },
+    {
+      "id": "2312.10793v3",
+      "title": "Demystifying Instruction Mixing for Fine-tuning Large Language Models",
+      "authors": [
+        "Renxi Wang",
+        "Haonan Li",
+        "Minghao Wu",
+        "Yuxia Wang"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2312.10793v3",
+      "summary": "Instruction tuning significantly enhances the performance of large language models (LLMs) across various tasks. However, the procedure to optimizing the mixing of instruction datasets for LLM fine-tuning is still poorly understood. This study categorizes instructions into three primary types: NLP downstream tasks, coding, and general chat. We explore the effects of instruction tuning on different combinations of datasets on LLM performance, and find that certain instruction types are more advantageous for specific applications but can negatively impact other areas. This work provides insights "
+    },
+    {
+      "id": "2310.00034v2",
+      "title": "PB-LLM: Partially Binarized Large Language Models",
+      "authors": [
+        "Yuzhang Shang",
+        "Zhihang Yuan",
+        "Qiang Wu",
+        "Zhen Dong"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2310.00034v2",
+      "summary": "This paper explores network binarization, a radical form of quantization, compressing model weights to a single bit, specifically for Large Language Models (LLMs) compression. Due to previous binarization methods collapsing LLMs, we propose a novel approach, Partially-Binarized LLM (PB-LLM), which can achieve extreme low-bit quantization while maintaining the linguistic reasoning capacity of quantized LLMs. Specifically, our exploration first uncovers the ineffectiveness of naive applications of existing binarization algorithms and highlights the imperative role of salient weights in achieving"
+    },
+    {
+      "id": "2405.19266v4",
+      "title": "PediatricsGPT: Large Language Models as Chinese Medical Assistants for Pediatric Applications",
+      "authors": [
+        "Dingkang Yang",
+        "Jinjie Wei",
+        "Dongling Xiao",
+        "Shunli Wang"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2405.19266v4",
+      "summary": "Developing intelligent pediatric consultation systems offers promising prospects for improving diagnostic efficiency, especially in China, where healthcare resources are scarce. Despite recent advances in Large Language Models (LLMs) for Chinese medicine, their performance is sub-optimal in pediatric applications due to inadequate instruction data and vulnerable training procedures. To address the above issues, this paper builds PedCorpus, a high-quality dataset of over 300,000 multi-task instructions from pediatric textbooks, guidelines, and knowledge graph resources to fulfil diverse diagnos"
+    },
+    {
+      "id": "2401.10034v3",
+      "title": "Evolutionary Computation in the Era of Large Language Model: Survey and Roadmap",
+      "authors": [
+        "Xingyu Wu",
+        "Sheng-hao Wu",
+        "Jibin Wu",
+        "Liang Feng"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.NE",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2401.10034v3",
+      "summary": "Large language models (LLMs) have not only revolutionized natural language processing but also extended their prowess to various domains, marking a significant stride towards artificial general intelligence. The interplay between LLMs and evolutionary algorithms (EAs), despite differing in objectives and methodologies, share a common pursuit of applicability in complex problems. Meanwhile, EA can provide an optimization framework for LLM's further enhancement under black-box settings, empowering LLM with flexible global search capacities. On the other hand, the abundant domain knowledge inhere"
+    }
+  ],
+  "null_results_ml": [
+    {
+      "id": "1907.01463v1",
+      "title": "Reproducibility in Machine Learning for Health",
+      "authors": [
+        "Matthew B. A. McDermott",
+        "Shirly Wang",
+        "Nikki Marinsek",
+        "Rajesh Ranganath"
+      ],
+      "year": 2019,
+      "cats": [
+        "cs.LG",
+        "cs.CY",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/1907.01463v1",
+      "summary": "Machine learning algorithms designed to characterize, monitor, and intervene on human health (ML4H) are expected to perform safely and reliably when operating at scale, potentially outside strict human supervision. This requirement warrants a stricter attention to issues of reproducibility than other fields of machine learning.   In this work, we conduct a systematic evaluation of over 100 recently published ML4H research papers along several dimensions related to reproducibility. We find that the field of ML4H compares poorly to more established machine learning fields, particularly concernin"
+    },
+    {
+      "id": "2306.04338v1",
+      "title": "Changing Data Sources in the Age of Machine Learning for Official Statistics",
+      "authors": [
+        "Cedric De Boom",
+        "Michael Reusens"
+      ],
+      "year": 2023,
+      "cats": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2306.04338v1",
+      "summary": "Data science has become increasingly essential for the production of official statistics, as it enables the automated collection, processing, and analysis of large amounts of data. With such data science practices in place, it enables more timely, more insightful and more flexible reporting. However, the quality and integrity of data-science-driven statistics rely on the accuracy and reliability of the data sources and the machine learning techniques that support them. In particular, changes in data sources are inevitable to occur and pose significant risks that are crucial to address in the c"
+    },
+    {
+      "id": "2006.16189v4",
+      "title": "DOME: Recommendations for supervised machine learning validation in biology",
+      "authors": [
+        "Ian Walsh",
+        "Dmytro Fishman",
+        "Dario Garcia-Gasulla",
+        "Tiina Titma"
+      ],
+      "year": 2020,
+      "cats": [
+        "q-bio.OT",
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2006.16189v4",
+      "summary": "Modern biology frequently relies on machine learning to provide predictions and improve decision processes. There have been recent calls for more scrutiny on machine learning performance and possible limitations. Here we present a set of community-wide recommendations aiming to help establish standards of supervised machine learning validation in biology. Adopting a structured methods description for machine learning based on data, optimization, model, evaluation (DOME) will aim to help both reviewers and readers to better understand and assess the performance and limitations of a method or ou"
+    },
+    {
+      "id": "2201.12150v2",
+      "title": "Learning Curves for Decision Making in Supervised Machine Learning: A Survey",
+      "authors": [
+        "Felix Mohr",
+        "Jan N. van Rijn"
+      ],
+      "year": 2022,
+      "cats": [
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2201.12150v2",
+      "summary": "Learning curves are a concept from social sciences that has been adopted in the context of machine learning to assess the performance of a learning algorithm with respect to a certain resource, e.g., the number of training examples or the number of training iterations. Learning curves have important applications in several machine learning contexts, most notably in data acquisition, early stopping of model training, and model selection. For instance, learning curves can be used to model the performance of the combination of an algorithm and its hyperparameter configuration, providing insights "
+    },
+    {
+      "id": "2302.08893v4",
+      "title": "Active learning for data streams: a survey",
+      "authors": [
+        "Davide Cacciarelli",
+        "Murat Kulahci"
+      ],
+      "year": 2023,
+      "cats": [
+        "stat.ML",
+        "cs.LG",
+        "stat.ME"
+      ],
+      "pdf": "https://arxiv.org/pdf/2302.08893v4",
+      "summary": "Online active learning is a paradigm in machine learning that aims to select the most informative data points to label from a data stream. The problem of minimizing the cost associated with collecting labeled observations has gained a lot of attention in recent years, particularly in real-world applications where data is only available in an unlabeled form. Annotating each observation can be time-consuming and costly, making it difficult to obtain large amounts of labeled data. To overcome this issue, many active learning strategies have been proposed in the last decades, aiming to select the "
+    },
+    {
+      "id": "2304.02381v2",
+      "title": "Physics-Inspired Interpretability Of Machine Learning Models",
+      "authors": [
+        "Maximilian P Niroomand",
+        "David J Wales"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2304.02381v2",
+      "summary": "The ability to explain decisions made by machine learning models remains one of the most significant hurdles towards widespread adoption of AI in highly sensitive areas such as medicine, cybersecurity or autonomous driving. Great interest exists in understanding which features of the input data prompt model decision making. In this contribution, we propose a novel approach to identify relevant features of the input data, inspired by methods from the energy landscapes field, developed in the physical sciences. By identifying conserved weights within groups of minima of the loss landscapes, we c"
+    },
+    {
+      "id": "2602.11092v2",
+      "title": "MerLin: A Discovery Engine for Photonic and Hybrid Quantum Machine Learning",
+      "authors": [
+        "Cassandre Notton",
+        "Benjamin Stott",
+        "Philippe Schoeb",
+        "Anthony Walsh"
+      ],
+      "year": 2026,
+      "cats": [
+        "cs.LG",
+        "cs.PL",
+        "quant-ph"
+      ],
+      "pdf": "https://arxiv.org/pdf/2602.11092v2",
+      "summary": "Identifying where quantum models may offer practical benefits in near term quantum machine learning (QML) requires moving beyond isolated algorithmic proposals toward systematic and empirical exploration across models, datasets, and hardware constraints. We introduce MerLin, an open-source framework designed as a discovery engine for photonic and hybrid quantum machine learning. MerLin integrates optimized strong simulation of linear optical circuits into standard PyTorch and scikit learn workflows, enabling end-to-end differentiable training of quantum layers.   MerLin is designed around syst"
+    },
+    {
+      "id": "2303.15563v1",
+      "title": "Privacy-preserving machine learning for healthcare: open challenges and future perspectives",
+      "authors": [
+        "Alejandro Guerra-Manzanares",
+        "L. Julian Lechuga Lopez",
+        "Michail Maniatakos",
+        "Farah E. Shamout"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.LG",
+        "cs.CR"
+      ],
+      "pdf": "https://arxiv.org/pdf/2303.15563v1",
+      "summary": "Machine Learning (ML) has recently shown tremendous success in modeling various healthcare prediction tasks, ranging from disease diagnosis and prognosis to patient treatment. Due to the sensitive nature of medical data, privacy must be considered along the entire ML pipeline, from model training to inference. In this paper, we conduct a review of recent literature concerning Privacy-Preserving Machine Learning (PPML) for healthcare. We primarily focus on privacy-preserving training and inference-as-a-service, and perform a comprehensive review of existing trends, identify challenges, and disc"
+    }
+  ],
+  "contradictory_objectives": [
+    {
+      "id": "2103.01400v3",
+      "title": "Smoothness Analysis of Adversarial Training",
+      "authors": [
+        "Sekitoshi Kanai",
+        "Masanori Yamada",
+        "Hiroshi Takahashi",
+        "Yuki Yamanaka"
+      ],
+      "year": 2021,
+      "cats": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2103.01400v3",
+      "summary": "Deep neural networks are vulnerable to adversarial attacks. Recent studies about adversarial robustness focus on the loss landscape in the parameter space since it is related to optimization and generalization performance. These studies conclude that the difficulty of adversarial training is caused by the non-smoothness of the loss function: i.e., its gradient is not Lipschitz continuous. However, this analysis ignores the dependence of adversarial attacks on model parameters. Since adversarial attacks are optimized for models, they should depend on the parameters. Considering this dependence,"
+    },
+    {
+      "id": "2205.14230v2",
+      "title": "Semi-supervised Semantics-guided Adversarial Training for Trajectory Prediction",
+      "authors": [
+        "Ruochen Jiao",
+        "Xiangguo Liu",
+        "Takami Sato",
+        "Qi Alfred Chen"
+      ],
+      "year": 2022,
+      "cats": [
+        "cs.LG",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "pdf": "https://arxiv.org/pdf/2205.14230v2",
+      "summary": "Predicting the trajectories of surrounding objects is a critical task for self-driving vehicles and many other autonomous systems. Recent works demonstrate that adversarial attacks on trajectory prediction, where small crafted perturbations are introduced to history trajectories, may significantly mislead the prediction of future trajectories and induce unsafe planning. However, few works have addressed enhancing the robustness of this important safety-critical task.In this paper, we present a novel adversarial training method for trajectory prediction. Compared with typical adversarial traini"
+    },
+    {
+      "id": "2010.01736v2",
+      "title": "Geometry-aware Instance-reweighted Adversarial Training",
+      "authors": [
+        "Jingfeng Zhang",
+        "Jianing Zhu",
+        "Gang Niu",
+        "Bo Han"
+      ],
+      "year": 2020,
+      "cats": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2010.01736v2",
+      "summary": "In adversarial machine learning, there was a common belief that robustness and accuracy hurt each other. The belief was challenged by recent studies where we can maintain the robustness and improve the accuracy. However, the other direction, whether we can keep the accuracy while improving the robustness, is conceptually and practically more interesting, since robust accuracy should be lower than standard accuracy for any model. In this paper, we show this direction is also promising. Firstly, we find even over-parameterized deep networks may still have insufficient model capacity, because adv"
+    },
+    {
+      "id": "2104.09630v2",
+      "title": "Quaternion Generative Adversarial Networks",
+      "authors": [
+        "Eleonora Grassucci",
+        "Edoardo Cicero",
+        "Danilo Comminiello"
+      ],
+      "year": 2021,
+      "cats": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "eess.IV"
+      ],
+      "pdf": "https://arxiv.org/pdf/2104.09630v2",
+      "summary": "Latest Generative Adversarial Networks (GANs) are gathering outstanding results through a large-scale training, thus employing models composed of millions of parameters requiring extensive computational capabilities. Building such huge models undermines their replicability and increases the training instability. Moreover, multi-channel data, such as images or audio, are usually processed by realvalued convolutional networks that flatten and concatenate the input, often losing intra-channel spatial relations. To address these issues related to complexity and information loss, we propose a famil"
+    },
+    {
+      "id": "2005.10190v4",
+      "title": "Feature Purification: How Adversarial Training Performs Robust Deep Learning",
+      "authors": [
+        "Zeyuan Allen-Zhu",
+        "Yuanzhi Li"
+      ],
+      "year": 2020,
+      "cats": [
+        "cs.LG",
+        "cs.NE",
+        "math.OC",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2005.10190v4",
+      "summary": "Despite the empirical success of using Adversarial Training to defend deep learning models against adversarial perturbations, so far, it still remains rather unclear what the principles are behind the existence of adversarial perturbations, and what adversarial training does to the neural network to remove them.   In this paper, we present a principle that we call Feature Purification, where we show one of the causes of the existence of adversarial examples is the accumulation of certain small dense mixtures in the hidden weights during the training process of a neural network; and more import"
+    },
+    {
+      "id": "2110.03135v4",
+      "title": "Label Noise in Adversarial Training: A Novel Perspective to Study Robust Overfitting",
+      "authors": [
+        "Chengyu Dong",
+        "Liyuan Liu",
+        "Jingbo Shang"
+      ],
+      "year": 2021,
+      "cats": [
+        "cs.LG",
+        "cs.AI",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2110.03135v4",
+      "summary": "We show that label noise exists in adversarial training. Such label noise is due to the mismatch between the true label distribution of adversarial examples and the label inherited from clean examples - the true label distribution is distorted by the adversarial perturbation, but is neglected by the common practice that inherits labels from clean examples. Recognizing label noise sheds insights on the prevalence of robust overfitting in adversarial training, and explains its intriguing dependence on perturbation radius and data quality. Also, our label noise perspective aligns well with our ob"
+    },
+    {
+      "id": "2308.03243v1",
+      "title": "Unsupervised Adversarial Detection without Extra Model: Training Loss Should Change",
+      "authors": [
+        "Chien Cheng Chyou",
+        "Hung-Ting Su",
+        "Winston H. Hsu"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2308.03243v1",
+      "summary": "Adversarial robustness poses a critical challenge in the deployment of deep learning models for real-world applications. Traditional approaches to adversarial training and supervised detection rely on prior knowledge of attack types and access to labeled training data, which is often impractical. Existing unsupervised adversarial detection methods identify whether the target model works properly, but they suffer from bad accuracies owing to the use of common cross-entropy training loss, which relies on unnecessary features and strengthens adversarial attacks. We propose new training losses to "
+    },
+    {
+      "id": "2006.11604v1",
+      "title": "How do SGD hyperparameters in natural training affect adversarial robustness?",
+      "authors": [
+        "Sandesh Kamath",
+        "Amit Deshpande",
+        "K V Subrahmanyam"
+      ],
+      "year": 2020,
+      "cats": [
+        "cs.CV",
+        "cs.CR",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "pdf": "https://arxiv.org/pdf/2006.11604v1",
+      "summary": "Learning rate, batch size and momentum are three important hyperparameters in the SGD algorithm. It is known from the work of Jastrzebski et al. arXiv:1711.04623 that large batch size training of neural networks yields models which do not generalize well. Yao et al. arXiv:1802.08241 observe that large batch training yields models that have poor adversarial robustness. In the same paper, the authors train models with different batch sizes and compute the eigenvalues of the Hessian of loss function. They observe that as the batch size increases, the dominant eigenvalues of the Hessian become lar"
+    }
+  ],
+  "shallow_alignment": [
+    {
+      "id": "2310.00905v2",
+      "title": "All Languages Matter: On the Multilingual Safety of Large Language Models",
+      "authors": [
+        "Wenxuan Wang",
+        "Zhaopeng Tu",
+        "Chang Chen",
+        "Youliang Yuan"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "pdf": "https://arxiv.org/pdf/2310.00905v2",
+      "summary": "Safety lies at the core of developing and deploying large language models (LLMs). However, previous safety benchmarks only concern the safety in one language, e.g. the majority language in the pretraining data such as English. In this work, we build the first multilingual safety benchmark for LLMs, XSafety, in response to the global deployment of LLMs in practice. XSafety covers 14 kinds of commonly used safety issues across 10 languages that span several language families. We utilize XSafety to empirically study the multilingual safety for 4 widely-used LLMs, including both close-API and open"
+    },
+    {
+      "id": "2309.02144v1",
+      "title": "Making Large Language Models Better Reasoners with Alignment",
+      "authors": [
+        "Peiyi Wang",
+        "Lei Li",
+        "Liang Chen",
+        "Feifan Song"
+      ],
+      "year": 2023,
+      "cats": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "pdf": "https://arxiv.org/pdf/2309.02144v1",
+      "summary": "Reasoning is a cognitive process of using evidence to reach a sound conclusion. The reasoning capability is essential for large language models (LLMs) to serve as the brain of the artificial general intelligence agent. Recent studies reveal that fine-tuning LLMs on data with the chain of thought (COT) reasoning process can significantly enhance their reasoning capabilities. However, we find that the fine-tuned LLMs suffer from an \\textit{Assessment Misalignment} problem, i.e., they frequently assign higher scores to subpar COTs, leading to potential limitations in their reasoning abilities. To"
+    },
+    {
+      "id": "2512.12066v2",
+      "title": "The Instability of Safety: How Random Seeds and Temperature Expose Inconsistent LLM Refusal Behavior",
+      "authors": [
+        "Erik Larsen"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2512.12066v2",
+      "summary": "Current safety evaluations of large language models rely on single-shot testing, implicitly assuming that model responses are deterministic and representative of the model's safety alignment. We challenge this assumption by investigating the stability of safety refusal decisions across random seeds and temperature settings. Testing four instruction-tuned models from three families (Llama 3.1 8B, Qwen 2.5 7B, Qwen 3 8B, Gemma 3 12B) on 876 harmful prompts across 20 different sampling configurations (4 temperatures x 5 random seeds), we find that 18-28% of prompts exhibit decision flips--the mod"
+    },
+    {
+      "id": "2509.01909v7",
+      "title": "Oyster-I: Beyond Refusal -- Constructive Safety Alignment for Responsible Language Models",
+      "authors": [
+        "Ranjie Duan",
+        "Jiexi Liu",
+        "Xiaojun Jia",
+        "Shiji Zhao"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.HC",
+        "cs.SC"
+      ],
+      "pdf": "https://arxiv.org/pdf/2509.01909v7",
+      "summary": "Large language models (LLMs) typically deploy safety mechanisms to prevent harmful content generation. Most current approaches focus narrowly on risks posed by malicious actors, often framing risks as adversarial events and relying on defensive refusals. However, in real-world settings, risks also come from non-malicious users seeking help while under psychological distress (e.g., self-harm intentions). In such cases, the model's response can strongly influence the user's next actions. Simple refusals may lead them to repeat, escalate, or move to unsafe platforms, creating worse outcomes. We i"
+    },
+    {
+      "id": "2505.17306v2",
+      "title": "Refusal Direction is Universal Across Safety-Aligned Languages",
+      "authors": [
+        "Xinpeng Wang",
+        "Mingyang Wang",
+        "Yihong Liu",
+        "Hinrich Sch\u00fctze"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2505.17306v2",
+      "summary": "Refusal mechanisms in large language models (LLMs) are essential for ensuring safety. Recent research has revealed that refusal behavior can be mediated by a single direction in activation space, enabling targeted interventions to bypass refusals. While this is primarily demonstrated in an English-centric context, appropriate refusal behavior is important for any language, but poorly understood. In this paper, we investigate the refusal behavior in LLMs across 14 languages using PolyRefuse, a multilingual safety dataset created by translating malicious and benign English prompts into these lan"
+    },
+    {
+      "id": "2506.04679v1",
+      "title": "Normative Conflicts and Shallow AI Alignment",
+      "authors": [
+        "Rapha\u00ebl Milli\u00e8re"
+      ],
+      "year": 2025,
+      "cats": [
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2506.04679v1",
+      "summary": "The progress of AI systems such as large language models (LLMs) raises increasingly pressing concerns about their safe deployment. This paper examines the value alignment problem for LLMs, arguing that current alignment strategies are fundamentally inadequate to prevent misuse. Despite ongoing efforts to instill norms such as helpfulness, honesty, and harmlessness in LLMs through fine-tuning based on human preferences, they remain vulnerable to adversarial attacks that exploit conflicts between these norms. I argue that this vulnerability reflects a fundamental limitation of existing alignment"
+    },
+    {
+      "id": "2606.07535v1",
+      "title": "Multilingual Refusal Alignment for Safer Large Language Models",
+      "authors": [
+        "Aleksandra Krasnod\u0119bska",
+        "Wojciech Kusa",
+        "Aldo Lipani"
+      ],
+      "year": 2026,
+      "cats": [
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2606.07535v1",
+      "summary": "As Large Language Models (LLMs) are deployed globally, ensuring their safety and alignment across multiple languages becomes paramount. However, safety behaviors often vary unpredictably between languages, posing significant challenges for consistent and ethical AI. In this work, we systematically investigate the dynamics of multilingual alignment, exploring whether single-language alignment transfers cross-lingually, how language consistency is preserved during training, and the resulting trade-offs with general knowledge capabilities. We introduce RefusEU, a novel refusal alignment dataset c"
+    },
+    {
+      "id": "2406.11801v2",
+      "title": "Safety Arithmetic: A Framework for Test-time Safety Alignment of Language Models by Steering Parameters and Activations",
+      "authors": [
+        "Rima Hazra",
+        "Sayan Layek",
+        "Somnath Banerjee",
+        "Soujanya Poria"
+      ],
+      "year": 2024,
+      "cats": [
+        "cs.CL"
+      ],
+      "pdf": "https://arxiv.org/pdf/2406.11801v2",
+      "summary": "Ensuring the safe alignment of large language models (LLMs) with human values is critical as they become integral to applications like translation and question answering. Current alignment methods struggle with dynamic user intentions and complex objectives, making models vulnerable to generating harmful content. We propose Safety Arithmetic, a training-free framework enhancing LLM safety across different scenarios: Base models, Supervised fine-tuned models (SFT), and Edited models. Safety Arithmetic involves Harm Direction Removal to avoid harmful content and Safety Alignment to promote safe "
+    }
+  ]
+}

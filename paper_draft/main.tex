@@ -1,0 +1,65 @@
+\documentclass{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+\usepackage{enumitem}
+
+% Theorem environments
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\numberwithin{equation}{section}
+
+% Import command files (if they exist)
+\InputIfFileExists{commands/math}{}{}
+\InputIfFileExists{commands/general}{}{}
+\InputIfFileExists{commands/macros}{}{}
+
+% Convenience notation local to this paper
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\cosphi}{\cos\varphi}
+
+% Bibliography style
+\bibliographystyle{amsplain}
+
+\title[Spectral Diagnosis of Hidden Robustness]{A Spectral Criterion for Genuine Robustness versus
+Artifact Nulls in Contradictory-Objective Training}
+
+\author{NeuriCo}
+\email{chicagohailab@gmail.com}
+
+\date{July 1, 2026}
+
+\subjclass[2020]{Primary 90C26, 37N40; Secondary 62F15, 68T07}
+
+\keywords{loss-landscape geometry, edge of stability, gradient conflict, generalized
+eigenvalue problem, multi-objective optimization, Bayes factor, alignment}
+
+\begin{document}
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\maketitle
+
+\input{sections/introduction}
+\input{sections/preliminaries}
+\input{sections/main_results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\bibliography{references}
+
+\end{document}

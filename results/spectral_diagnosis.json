@@ -1,0 +1,28 @@
+{
+  "E1_phase_transition": {
+    "trials": 500,
+    "dim": 6,
+    "failures": 0,
+    "max_|lambda_min(H_a - mu_min H_b)|": 5.724033679691811e-14,
+    "pass": true
+  },
+  "E2_cosphi_nondiagnostic": {
+    "cos_phi_at_minimum": -1.0,
+    "cos_phi_at_saddle": -0.9999999999999998,
+    "cos_phi_indistinguishable": true,
+    "spectrum_min_lambda_min": 18.00575305586936,
+    "spectrum_saddle_lambda_min": -6.964190432984816,
+    "minimum_is_PD": true,
+    "saddle_is_indefinite": true,
+    "contradiction_ratio_r": 1.038290792983935,
+    "mu_min": 0.69219386198929,
+    "pass": true
+  },
+  "E4_barrier_closed_form": {
+    "trials": 300,
+    "dim": 6,
+    "max_|Delta_numeric - Delta_closed|": 1.2168044349891716e-13,
+    "sign_convention_holds (PD->valley, indef->barrier)": true,
+    "pass": true
+  }
+}
